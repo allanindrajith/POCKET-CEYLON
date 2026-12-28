@@ -1,0 +1,6 @@
+Direct scene, reload and reduced-motion pose OK
+Hotspot drag, release outside, right button pan, blur and pointer cancel OK
+Power saver and WebGL loss/retry OK
+Sinhala and Tamil scene name and search OK
+Session-only favourites, three active switches, audio and frame cleanup OK
+Errors [] external []

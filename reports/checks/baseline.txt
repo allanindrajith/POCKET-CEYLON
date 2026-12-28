@@ -1,0 +1,5 @@
+Opening the 4.2 project under Chromium
+Typed Kandy in To and pressed Done. The stored route was still Matara to Colombo.
+Selected Kandy from the list and dismissed the native replacement prompt. The change was lost.
+Clicked Reverse journey. The two fields changed but the sample trip title was still Matara to Colombo.
+The unmodified 4.2 source passed its original 52 Node tests.

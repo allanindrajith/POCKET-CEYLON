@@ -1,0 +1,969 @@
+.directoryButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  min-height: 62px;
+  background: linear-gradient(116deg, #135961, #0d454d);
+  border: 1px solid #85c7bb47;
+  padding: 10px 14px;
+  margin: 8px 0 14px;
+  border-radius: 16px;
+  color: #fff8df;
+}
+.directoryButton:hover {
+  background: #12616a;
+}
+.directoryButton > span:first-child {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 37px;
+  height: 37px;
+  flex: none;
+  color: #ffd17b;
+  background: #e9b44a1f;
+}
+.directoryButton span:nth-child(2) {
+  flex: 1;
+}
+.directoryButton b,
+.dirRow b,
+.dirChoice b {
+  display: block;
+  font-size: 15px;
+  line-height: 1.28;
+  font-weight: 650;
+}
+.directoryButton small,
+.directory small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.35;
+  color: #b6d7d5;
+  margin-top: 3px;
+}
+.directory {
+  margin: auto;
+  position: fixed;
+  inset: 0;
+  width: min(1170px, 96vw);
+  height: min(855px, 94dvh);
+  max-height: none;
+  max-width: none;
+  background: #073842;
+  color: #fcf7e7;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 25px 110px #001d2abd;
+  border: 1px solid #9de1d342;
+  text-align: left;
+  font-family: DM, LocalSI, LocalTA, sans-serif;
+}
+.directory::backdrop {
+  background: #001f29bd;
+  backdrop-filter: blur(9px);
+}
+.directory :is(h2, h3, b, p, small, span) {
+  overflow-wrap: anywhere;
+}
+.directoryLayout {
+  display: grid;
+  grid-template-columns: clamp(355px, 34vw, 426px) 1fr;
+  grid-template-rows: auto auto minmax(0, 1fr) auto;
+  height: 100%;
+  position: relative;
+}
+.directoryLayout > * {
+  min-width: 0;
+}
+.directoryTop,
+.dirMeta,
+.dirSection,
+.pickTitle,
+.dirTools,
+.nearFilter,
+.dirFilters,
+.dirQuery,
+.dirRow,
+.dirActs,
+.dirRoles,
+.directory button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.directory button {
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.2;
+  min-height: 44px;
+}
+.directory button:hover {
+  filter: brightness(1.15);
+}
+.directory button svg {
+  flex: none;
+}
+.directoryTop {
+  grid-area: 1/1;
+  justify-content: space-between;
+  padding: 21px 22px 9px;
+}
+.dirKicker {
+  color: #ffcf75;
+  display: block;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.directory h2 {
+  font-size: 29px;
+  letter-spacing: -0.6px;
+  margin: 4px 0 0;
+  line-height: 1.08;
+}
+.dirIcon {
+  background: #ffffff14;
+  border-radius: 50%;
+  width: 44px;
+  flex: none;
+}
+.directoryControls {
+  grid-area: 2/1;
+  padding: 6px 21px 2px;
+}
+.dirRoles {
+  border-radius: 12px;
+  background: #032d35;
+  padding: 3px;
+  gap: 3px;
+  margin-bottom: 11px;
+}
+.directory .dirRoles button {
+  border-radius: 10px;
+  flex: 1;
+  font-size: 13px;
+  color: #c2ded9;
+  gap: 5px;
+}
+.dirRoles button svg,
+.dirTools button svg {
+  width: 16px;
+  height: 16px;
+}
+.dirRoles button[aria-pressed='true'],
+.dirTools button[aria-pressed='true'],
+.directory .dirPrimary {
+  background: #ffd378;
+  color: #073842;
+}
+.dirQuery,
+.dirFilters select,
+.nearFilter select {
+  color: #f7f5e5;
+  background: #022d37;
+  border: 1px solid #8ccace57;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.dirQuery {
+  height: 48px;
+  padding: 0 12px;
+  color: #ffc963;
+}
+.dirQuery:focus-within {
+  border-color: var(--gold);
+}
+.dirQuery input {
+  min-width: 0;
+  background: none;
+  border: 0;
+  flex: 1;
+  color: #fff;
+  font-size: 16px;
+  outline: none;
+  padding: 0;
+}
+.dirQuery input::placeholder {
+  color: #a7c5c5;
+}
+.dirFilters {
+  margin-top: 9px;
+}
+.dirFilters select {
+  min-width: 0;
+  flex: 1.45;
+  width: 100%;
+  height: 44px;
+  padding: 0 8px;
+  color: #ebf5ec;
+}
+.dirFilters select + select {
+  flex: 1;
+}
+.dirMeta {
+  justify-content: space-between;
+  font-size: 12px;
+  color: #c8e5e4;
+}
+.directory .dirMeta button,
+.directory .nearFilter button {
+  color: #ffda93;
+  font-size: 12px;
+}
+.dirMeta button[aria-pressed] {
+  gap: 5px;
+  color: #cce8df;
+}
+.dirMeta button[aria-pressed='true'] {
+  color: #ffce6a;
+}
+.toggleCircle {
+  width: 12px;
+  height: 12px;
+  border: 1px solid;
+  border-radius: 3px;
+}
+.nearFilter {
+  padding-top: 4px;
+  font-size: 12px;
+}
+.nearFilter b {
+  flex: 1;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  font-weight: 550;
+}
+.nearFilter select {
+  padding: 6px;
+}
+.dirMap {
+  grid-area: 1/2/5/3;
+  position: relative;
+  min-height: 0;
+  overflow: hidden;
+  background: #347e87;
+}
+.dirTools {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: 12px;
+  pointer-events: none;
+  gap: 7px;
+}
+.dirTools button,
+.directory .centreAt,
+.pinHint {
+  box-shadow: 0 4px 12px #002c4033;
+  background: #063c47f5;
+  border: 1px solid #e4ffff40;
+  border-radius: 25px;
+  padding: 0 14px;
+  color: #fff7df;
+  pointer-events: auto;
+  white-space: nowrap;
+}
+.directory .centreAt,
+.pinHint {
+  position: absolute;
+  bottom: 52px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 13px;
+  max-width: 95%;
+}
+.pinHint {
+  padding: 11px 18px;
+  white-space: normal;
+}
+.directory .mapToggle {
+  display: none;
+}
+.directoryList,
+.gpsRequest {
+  grid-area: 3/1/5/2;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0 20px 17px;
+  border-top: 1px solid #edfff326;
+  scrollbar-width: thin;
+  scrollbar-color: #6ba9ac transparent;
+}
+.isPicked .directoryList {
+  grid-area: 3/1;
+}
+.dirSection {
+  justify-content: space-between;
+  padding: 13px 2px 7px;
+  color: #ffda8c;
+  font-size: 13px;
+  font-weight: 650;
+}
+.directory .dirSection small {
+  font-size: 11px;
+  font-weight: 500;
+  text-align: right;
+}
+.directory .dirRow {
+  background: none;
+  width: 100%;
+  padding: 11px 5px;
+  gap: 12px;
+  border-bottom: 1px solid #96c2bd26;
+  text-align: left;
+  justify-content: flex-start;
+}
+.dirRow span:nth-child(2) {
+  flex: 1;
+}
+.dirRow b {
+  color: #fcf7e7;
+}
+.dirRow small {
+  font-weight: 440;
+}
+.directory .dirRow[aria-pressed='true'],
+.directory .dirRow:hover {
+  background: #15545d;
+  border-radius: 12px;
+}
+.dirRow[aria-pressed='true'] b {
+  color: #ffda88;
+}
+.locThumb {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  overflow: hidden;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  color: #8ee0d4;
+  background: #11545e;
+}
+.toneNature {
+  background: #205648;
+  color: #a8e0a6;
+}
+.toneCulture,
+.toneHeritage {
+  background: #60543d;
+  color: #ffdc9a;
+}
+.toneCity,
+.toneFood {
+  background: #643f39;
+  color: #ffb991;
+}
+.toneCoast {
+  background: #1d5573;
+  color: #92e0fc;
+}
+.locThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.dirRow > span:last-child {
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column;
+  color: #aed3ce;
+  gap: 4px;
+}
+.dirRow em,
+.dirRow .warnRoad {
+  color: #ffce75;
+  font-size: 11px;
+  font-style: normal;
+  max-width: 75px;
+}
+.directory .moreRows {
+  width: 100%;
+  border-radius: 12px;
+  background: #124d55;
+  margin-top: 12px;
+}
+.gpsRequest,
+.emptyDir {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: safe center;
+  padding: 24px;
+  text-align: center;
+  background: #073842;
+  gap: 12px;
+}
+.directory .gpsRequest {
+  margin: 0;
+  border-radius: 0;
+  color: #fff8e5;
+  z-index: 2;
+}
+.gpsRequest h3 {
+  font-size: 25px;
+  color: inherit;
+  margin: 3px 0;
+}
+.directory .gpsRequest p,
+.emptyDir p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #cde3e0;
+  margin: 0;
+}
+.gpsBadge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: #ffd672;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #2c5a5c;
+}
+.directory .dirPrimary {
+  border-radius: 24px;
+  padding: 0 20px;
+}
+.directory .plainDir {
+  color: #fcd485;
+}
+.dirChoice {
+  grid-area: 4/1;
+  background: #0c4750;
+  border-top: 1px solid #99c6c972;
+  padding: 12px 20px 16px;
+  box-shadow: 0 -10px 30px #00273166;
+  z-index: 1;
+  max-height: 38dvh;
+  overflow-y: auto;
+}
+.pickTitle {
+  justify-content: space-between;
+}
+.pickTitle button {
+  width: 35px;
+  margin: -8px -8px -8px 0;
+  flex: none;
+}
+.pickDetails span,
+.pickDetails small {
+  display: block;
+  font-size: 12px;
+  color: #d0e7df;
+  line-height: 1.45;
+}
+.pickDetails .roadError {
+  color: #ffdc94;
+}
+.pickDetails .matchNote {
+  color: #8ef7cd;
+}
+.dirActs {
+  margin-top: 10px;
+}
+.dirActs button {
+  flex: 1;
+  border-radius: 23px;
+  background: #1d5d66;
+}
+.dirActs .dirPrimary {
+  flex: 1.25;
+}
+.directory .mapkeys button {
+  width: 44px;
+}
+.desk .endpoint label {
+  padding-right: 95px;
+}
+.desk .endpoint .openDirectory {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  position: absolute;
+  right: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.desk :not(.points) > .endpoint .openDirectory {
+  right: 4px;
+}
+.desk .endpoint .openDirectory:hover,
+.desk .endpoint .openDirectory:focus {
+  background: #2e6262;
+}
+.desk .endpoint .results {
+  position: relative;
+  top: 0;
+  width: 100%;
+  border-color: #347079;
+  max-height: min(335px, 45vh);
+}
+/* Both inputs and the swap target stay still as search results open and close. */
+.desk .points {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+}
+.desk .points .endpoint {
+  display: contents;
+}
+.desk .points .endpointField {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  background: #031f2944;
+  border-radius: 17px 17px 0 0;
+}
+.desk .points [data-end='to'] .endpointField {
+  grid-row: 2;
+  border-top: 1px solid #b1ded639;
+  border-radius: 0 0 17px 17px;
+}
+.desk .points .endpointField:focus-within {
+  background-color: #10434c;
+  box-shadow: inset 0 0 0 1px #e3bf79;
+}
+.desk .points .endpoint .results {
+  grid-column: 1;
+  grid-row: 4;
+  overscroll-behavior: contain;
+}
+.desk .points .endpoint:has(.results) .openDirectory {
+  top: 50%;
+}
+.desk .points .swap {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  top: 50%;
+  right: 5px;
+  width: 44px;
+  height: 44px;
+  touch-action: manipulation;
+}
+.desk .points .openDirectory {
+  right: 50px;
+}
+.desk .points .endpoint label {
+  padding-right: 96px;
+}
+.desk .endpointStrip strong {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.desk .endpointStrip span {
+  flex-shrink: 0;
+}
+.desk .routeFieldError {
+  grid-row: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 4px 12px;
+  font-size: 0.92rem;
+  color: #ffda93;
+}
+.desk .endpointField:has([aria-invalid='true']) {
+  box-shadow: inset 0 0 0 1px #f5af6d;
+}
+
+.desk .endpoint .results .seeDirectory {
+  color: #ffdd8a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.results strong,
+.results small {
+  display: block;
+}
+.results small {
+  color: #bcdbd9;
+}
+.desk .endpoint:has(.results) .openDirectory {
+  top: 30px;
+}
+.desk .swap {
+  right: 6px;
+  width: 41px;
+  height: 41px;
+  z-index: 16;
+}
+.locationTag {
+  color: #bfe7e0;
+  line-height: 1.5;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.locationTag button {
+  color: #ffd47b;
+  margin-left: auto;
+  min-height: 44px;
+  padding: 0 4px;
+}
+@media (min-width: 761px) and (max-height: 680px) {
+  .directory {
+    height: 98dvh;
+  }
+  .directoryTop {
+    padding: 9px 16px 5px;
+  }
+  .directoryControls {
+    padding: 4px 16px;
+  }
+  .dirChoice {
+    padding: 8px 15px;
+  }
+  .dirKicker {
+    display: none;
+  }
+  .directory .gpsRequest {
+    grid-area: 2/1/5/2;
+  }
+  .directory.geoActive .directoryControls {
+    visibility: hidden;
+  }
+  .directoryLayout {
+    grid-template-rows: auto auto minmax(82px, 1fr) auto;
+    overflow-y: auto;
+  }
+}
+@media (max-width: 760px), (max-height: 520px) and (max-width: 950px) {
+  .directory {
+    width: 100%;
+    height: 100dvh;
+    border-radius: 0;
+    border: 0;
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .directoryLayout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(146px, 30%) minmax(0, 1fr) auto;
+  }
+  .directoryTop {
+    grid-area: 1/1;
+    padding: 5px 15px;
+  }
+  .directory h2 {
+    font-size: 23px;
+    margin: 0;
+  }
+  .dirKicker {
+    display: none;
+  }
+  .directoryControls {
+    grid-area: 2/1;
+    padding: 0 14px;
+  }
+  .dirRoles {
+    margin: 0 0 6px;
+  }
+  .directory .dirRoles button {
+    font-size: 12px;
+  }
+  .dirFilters {
+    margin-top: 6px;
+  }
+  .dirFilters select {
+    font-size: 13px;
+  }
+  .dirQuery {
+    height: 44px;
+  }
+  .dirMap {
+    grid-area: 3/1;
+  }
+  .dirMeta,
+  .directory .dirMeta button {
+    font-size: 11px;
+  }
+  .directoryList,
+  .isPicked .directoryList {
+    grid-area: 4/1;
+    padding: 0 14px 12px;
+  }
+  .dirChoice {
+    grid-area: 5/1;
+    padding: 9px 14px;
+    max-height: 33dvh;
+  }
+  .dirChoice b {
+    font-size: 15px;
+  }
+  .dirTools {
+    left: 8px;
+    right: 8px;
+    top: 8px;
+    justify-content: center;
+    gap: 5px;
+  }
+  .dirTools button {
+    font-size: 12px;
+    padding: 0 10px;
+    gap: 4px;
+  }
+  .directory .mapToggle {
+    display: grid;
+    width: 44px;
+  }
+  .directory .centreAt,
+  .pinHint {
+    bottom: 25px;
+    min-height: 37px;
+    font-size: 12px;
+    padding: 0 12px;
+  }
+  .directory .mapkeys {
+    right: 5px;
+    top: 52%;
+    transform: translateY(-50%) scale(0.91);
+  }
+  .directory .mapkeys span {
+    display: none;
+  }
+  .directory .gpsRequest {
+    grid-area: 2/1/6/2;
+    padding: 30px;
+    justify-content: safe center;
+  }
+  .directory.geoActive .dirMap,
+  .directory.geoActive .directoryControls,
+  .directory.geoActive .directoryList {
+    visibility: hidden;
+  }
+  .bigMap .dirMap {
+    grid-area: 2/1/6/2;
+  }
+  .bigMap.isPicked .dirMap {
+    grid-area: 2/1/5/2;
+  }
+  .bigMap .directoryList,
+  .bigMap .directoryControls {
+    visibility: hidden;
+  }
+  .isPicked .dirSection {
+    display: none;
+  }
+  .isPicked .directoryLayout {
+    grid-template-rows: auto auto minmax(146px, 28%) minmax(0, 1fr) auto;
+  }
+  .directory.isPicked:not(.geoActive, .bigMap) .dirQuery,
+  .directory.isPicked:not(.geoActive, .bigMap) .dirMeta,
+  .directory.isPicked:not(.geoActive, .bigMap) .dirFilters {
+    display: none;
+  }
+  .dirRow small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 374px) {
+  .dirTools button {
+    padding: 0 7px;
+  }
+  .directory .dirRoles button {
+    gap: 4px;
+  }
+  .dirRoles svg {
+    display: none;
+  }
+  .directory .dirMeta button {
+    gap: 3px;
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .directory {
+    width: 100%;
+    height: 100dvh;
+    border: 0;
+    border-radius: 0;
+  }
+  .directory .directoryLayout {
+    grid-template-columns: min(44vw, 360px) 1fr;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    overflow: hidden;
+  }
+  .dirKicker,
+  .directory .mapToggle {
+    display: none;
+  }
+  .directoryTop {
+    grid-area: 1/1;
+    padding: 1px 12px;
+  }
+  .directory h2 {
+    font-size: 20px;
+  }
+  .directoryControls {
+    grid-area: 2/1;
+    padding: 0 9px;
+  }
+  .directory .dirMap,
+  .bigMap.isPicked .dirMap,
+  .bigMap .dirMap {
+    grid-area: 1/2/5/3;
+  }
+  .directory .directoryList {
+    grid-area: 3/1;
+    padding: 0 10px;
+  }
+  .directory .dirChoice {
+    grid-area: 4/1;
+    max-height: 55dvh;
+  }
+  .directory.isPicked .dirFilters,
+  .directory.isPicked .dirQuery,
+  .directory.isPicked .dirMeta,
+  .directory .dirSection {
+    display: none;
+  }
+  .directory.geoActive .dirMap,
+  .bigMap .directoryList,
+  .bigMap .directoryControls {
+    visibility: visible;
+  }
+  .directory.geoActive .directoryControls,
+  .directory.geoActive .directoryList {
+    visibility: hidden;
+  }
+  .directory .gpsRequest {
+    grid-area: 2/1/5/2;
+    padding: 10px;
+  }
+  .gpsBadge {
+    display: none;
+  }
+  .directory .dirRoles button {
+    font-size: 12px;
+  }
+  .dirRoles {
+    margin-bottom: 4px;
+  }
+  .dirTools button {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .dirTools {
+    top: 8px;
+    left: 8px;
+  }
+}
+.directory .dirChoice {
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.directory .dirPrimary {
+  line-height: 1.4;
+  padding-block: 6px;
+}
+.directory .directoryTop {
+  position: relative;
+  inset: auto;
+}
+.directory button:disabled {
+  cursor: default;
+}
+@media (max-width: 760px) {
+  .directory .dirTools {
+    justify-content: flex-start;
+  }
+  .directory .dirTools button {
+    white-space: normal;
+  }
+  .directory .mapkeys {
+    right: 4px;
+    top: 55%;
+    transform: translateY(-40%);
+  }
+}
+@media (min-width: 951px) {
+  .directory .centreAt {
+    right: 17px;
+    top: 18px;
+    left: auto;
+    bottom: auto;
+    transform: none;
+  }
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .dirMap .centreAt {
+    left: 12px;
+    transform: none;
+    font-size: 11px;
+    bottom: 30px;
+    min-height: 36px;
+    top: auto;
+    padding: 0 9px;
+  }
+  .directory .osm {
+    bottom: 1px;
+  }
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .directory .bar-scale {
+    bottom: 1px;
+    left: 8px;
+  }
+  .directory .mapkeys {
+    top: auto;
+    bottom: 22px;
+    transform: none;
+    right: 5px;
+  }
+  .directory .dirTools {
+    left: 7px;
+    right: 56px;
+    gap: 5px;
+  }
+  .directory .dirTools button {
+    padding-inline: 9px;
+    line-height: 1.35;
+    font-size: 12px;
+    min-width: 44px;
+  }
+  .directory .dirTools .mapToggle {
+    flex: 0 0 44px;
+  }
+  .directory .centreAt {
+    min-height: 44px;
+    bottom: 23px;
+    left: 7px;
+    max-width: calc(100% - 69px);
+  }
+  .directory .dirQuery button,
+  .directory .nearFilter button,
+  .directory .pickTitle button {
+    min-width: 44px;
+  }
+  .directory .nearFilter select {
+    height: 44px;
+  }
+}
+@media (max-width: 374px) and (orientation: portrait) {
+  .directory .dirTools button {
+    padding-inline: 7px;
+    font-size: 11px;
+  }
+  .directory .dirTools {
+    gap: 4px;
+  }
+  .directory .dirChoice .dirActs button {
+    padding: 4px 9px;
+    font-size: 13px;
+  }
+}

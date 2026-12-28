@@ -1,0 +1,15 @@
+Chromium 143.0.7499.0 file:///Pocket-Ceylon-7.0.0.html
+Before 5 ('Distance\n563.5 km\nDriving\n10 h 8 min\nArrival\n21:01\n\n2 h 10 min visits · 43 min access · 13 h 1 min total', '2.048', '0.0850', 203) ['Sigiriya · Lion Rock', 'Dambulla Cave Temple', 'Yapahuwa', 'Temple of the Tooth', 'Sembuwaththa Lake', 'Ramboda Falls', 'Devon Falls', 'Panduwasnura', 'Nilaveli Beach']
+Route, labels, storage, scroll, camera and schedule restored
+Matching PDF with seven links
+Road scale restored 51.3679px 10 km
+Bentota selection and yaw restored 1.1265
+Destinations district restored
+Paused island story, opt-in sound and resumption OK
+Signature scene True
+Postcard Ceylon-elephant-landscape.jpg 396430
+Postcard Ceylon-elephant-portrait.jpg 290313
+Wild / managed care, filtered gallery + Back + Forward, comparison, singleton, no results, zoo, walk, reload, invalid slug OK
+Mobile 360 800 filters, navigation, bounds and interaction OK
+Mobile 390 844 filters, navigation, bounds and interaction OK
+Errors [] external []

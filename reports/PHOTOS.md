@@ -1,0 +1,112 @@
+# Image credits
+
+The local WebP files are resized copies of the photographs linked below. Each retains its stated licence. The file page includes the original resolution, creator information and licence history. Some cards show a labelled neighbourhood view. The source pages were consulted on 25 and 27 December 2026. Map and guide layouts crop some images to fit their frames.
+
+| Local file | Original file page | Author | Rights |
+| --- | --- | --- | --- |
+| p16940803.webp | [ColomboPortLighthouse.jpg](https://commons.wikimedia.org/wiki/File:ColomboPortLighthouse.jpg) | Rehman | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p9368275.webp | [Colombo - Galle Face.jpg](https://commons.wikimedia.org/wiki/File:Colombo_-_Galle_Face.jpg) | Mayakaru at English Wikipedia | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | 
+| p6311587.webp | [Colombo 02.jpg](https://commons.wikimedia.org/wiki/File:Colombo_02.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p33499509.webp | [Colombo Fort Railway Station 4.JPG](https://commons.wikimedia.org/wiki/File:Colombo_Fort_Railway_Station_4.JPG) | Gobbler | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p24823190.webp | [Dutch Hospital.jpg](https://commons.wikimedia.org/wiki/File:Dutch_Hospital.jpg) | Kanatonian | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p43129489.webp | [Kayman's Gate (1).jpg](https://commons.wikimedia.org/wiki/File:Kayman%27s_Gate_%281%29.jpg) | Dan arndt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p6328576.webp | [Khan Clock Tower (5439875749).jpg](https://commons.wikimedia.org/wiki/File:Khan_Clock_Tower_%285439875749%29.jpg) | Jorge Láscar from Australia | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p16940552.webp | [LK-colombo-uhrturm.jpg](https://commons.wikimedia.org/wiki/File:LK-colombo-uhrturm.jpg) | Balou46 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p24812055.webp | [WerangaR Old Parliament CMB.jpeg](https://commons.wikimedia.org/wiki/File:WerangaR_Old_Parliament_CMB.jpeg) | weranga rajapaksha | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | 
+| p47029291.webp | [Arcade Independence Square, Colombo, Sri Lanka.jpg](https://commons.wikimedia.org/wiki/File:Arcade_Independence_Square,_Colombo,_Sri_Lanka.jpg) | Anuradha Dullewe Wijeyeratne | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p14231650.webp | [Colombo - Lake.jpg](https://commons.wikimedia.org/wiki/File:Colombo_-_Lake.jpg) | Mayakaru at English Wikipedia | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | 
+| p21689086.webp | [Colombo Municipal Council.JPG](https://commons.wikimedia.org/wiki/File:Colombo_Municipal_Council.JPG) | AKS.9955 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p1054309.webp | [Gangaramaya Temple.JPG](https://commons.wikimedia.org/wiki/File:Gangaramaya_Temple.JPG) | AKS.9955 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p18475428.webp | [Independence Commemoration Hall.jpg](https://commons.wikimedia.org/wiki/File:Independence_Commemoration_Hall.jpg) | Charaka Ranasinghe | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p47055413.webp | [Pettah Floating Market 2.jpg](https://commons.wikimedia.org/wiki/File:Pettah_Floating_Market_2.jpg) | Dan arndt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p50583463.webp | [Seema Malaka temple.JPG](https://commons.wikimedia.org/wiki/File:Seema_Malaka_temple.JPG) | AKS.9955 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p53648792.webp | [St. Anthony's Shrine, Kochchikade.jpg](https://commons.wikimedia.org/wiki/File:St._Anthony%27s_Shrine,_Kochchikade.jpg) | AntanO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p9537866.webp | [Viharamahadevi Park incl. Town Hall.jpg](https://commons.wikimedia.org/wiki/File:Viharamahadevi_Park_incl._Town_Hall.jpg) | Kondephy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p2176085.webp | [Colombo Dutch Museum.jpg](https://commons.wikimedia.org/wiki/File:Colombo_Dutch_Museum.jpg) | L Manju | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p16940927.webp | [Dondra Head Lighthouse - ATennakoon.jpg](https://commons.wikimedia.org/wiki/File:Dondra_Head_Lighthouse_-_ATennakoon.jpg) | Amila Tennakoon | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p43568007.webp | [Dutch Star Fort, Matara 0691.jpg](https://commons.wikimedia.org/wiki/File:Dutch_Star_Fort,_Matara_0691.jpg) | Michael Gunther | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p44558015.webp | [Matara Bodhiya 1.jpg](https://commons.wikimedia.org/wiki/File:Matara_Bodhiya_1.jpg) | L Manju | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p4140912.webp | [Sri Lanka Photo197.jpg](https://commons.wikimedia.org/wiki/File:Sri_Lanka_Photo197.jpg) | psychoslave | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p28476363.webp | [Galway's Land national park.jpg](https://commons.wikimedia.org/wiki/File:Galway%27s_Land_national_park.jpg) | Javith Dulnita | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | 
+| p18757337.webp | [Hakgala Botanical Garden.jpg](https://commons.wikimedia.org/wiki/File:Hakgala_Botanical_Garden.jpg) | Own work of Buddhika Mawella | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p43261036.webp | [Mirissa-Plage (3).jpg](https://commons.wikimedia.org/wiki/File:Mirissa-Plage_%283%29.jpg) | Ji-Elle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p48582613.webp | [Nuwara Eliya Post Office (2).jpg](https://commons.wikimedia.org/wiki/File:Nuwara_Eliya_Post_Office_%282%29.jpg) | Dan arndt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p30185215.webp | [Seetha Amman Temple Seetha Eliya.jpg](https://commons.wikimedia.org/wiki/File:Seetha_Amman_Temple_Seetha_Eliya.jpg) | Buddhika Mawella | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | 
+| p509982.webp | [Srilankamountainforest.jpg](https://commons.wikimedia.org/wiki/File:Srilankamountainforest.jpg) | Faslan at en.wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | 
+| p20826429.webp | [UG-LK Photowalk - 2018-03-25 - Devon Falls (2).jpg](https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-25_-_Devon_Falls_%282%29.jpg) | Rehman Abubakr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p19185539.webp | [UG-LK Photowalk - 2018-03-25 - St Clairs Falls (1).jpg](https://commons.wikimedia.org/wiki/File:UG-LK_Photowalk_-_2018-03-25_-_St_Clairs_Falls_%281%29.jpg) | Rehman Abubakr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p39253612.webp | [Victoria Park, by Sandunruki.jpg](https://commons.wikimedia.org/wiki/File:Victoria_Park,_by_Sandunruki.jpg) | Sandunruki at English Wikipedia | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | 
+| p20841064.webp | [Weligama Beach in Sri Lanka.jpg](https://commons.wikimedia.org/wiki/File:Weligama_Beach_in_Sri_Lanka.jpg) | Honeplus | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p19227126.webp | [Bambarakanda Waterfall.jpg](https://commons.wikimedia.org/wiki/File:Bambarakanda_Waterfall.jpg) | Kiriwattuduwa | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p13157714.webp | [Buduruvagala.JPG](https://commons.wikimedia.org/wiki/File:Buduruvagala.JPG) | Vishvax ( talk ) ( Uploads ) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p19246381.webp | [Diyaluma Falls 1.jpg](https://commons.wikimedia.org/wiki/File:Diyaluma_Falls_1.jpg) | Travel Local | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p11351769.webp | [Dunhinda.jpg](https://commons.wikimedia.org/wiki/File:Dunhinda.jpg) | Srlnkn at English Wikipedia | Public domain | 
+| p43195195.webp | [Ella railway station.jpg](https://commons.wikimedia.org/wiki/File:Ella_railway_station.jpg) | Dan arndt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p20171545.webp | [Haputale town 01 640.jpg](https://commons.wikimedia.org/wiki/File:Haputale_town_01_640.jpg) | Kapidis ( talk ). The original uploader was Kapidis at English Wikipedia . | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p46995800.webp | [The Nine Arches Bridge.jpg](https://commons.wikimedia.org/wiki/File:The_Nine_Arches_Bridge.jpg) | MichaelJames2468 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p5835959.webp | [Dambulla-buddhastupa.jpg](https://commons.wikimedia.org/wiki/File:Dambulla-buddhastupa.jpg) | Lankapic | [CC BY 2.5](https://creativecommons.org/licenses/by/2.5) | 
+| p52165988.webp | [Gadaladeniya Viharaya 02.JPG](https://commons.wikimedia.org/wiki/File:Gadaladeniya_Viharaya_02.JPG) | Cherubino | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p31669131.webp | [Galle Fort.jpg](https://commons.wikimedia.org/wiki/File:Galle_Fort.jpg) | Rovin Shanila | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p2610277.webp | [Hikkaduwa3.JPG](https://commons.wikimedia.org/wiki/File:Hikkaduwa3.JPG) | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p24722047.webp | [Kandy Lake (9).jpg](https://commons.wikimedia.org/wiki/File:Kandy_Lake_%289%29.jpg) | Ji-Elle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p34680975.webp | [Nalanda Gedige.jpg](https://commons.wikimedia.org/wiki/File:Nalanda_Gedige.jpg) | Anton Croos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p50166078.webp | [Pidurangala Buddha (1).jpg](https://commons.wikimedia.org/wiki/File:Pidurangala_Buddha_%281%29.jpg) | Ji-Elle | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p1203157.webp | [Sigiriya (141688197).jpeg](https://commons.wikimedia.org/wiki/File:Sigiriya_%28141688197%29.jpeg) | Wrobell | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p1950079.webp | [Unawatuna.jpg](https://commons.wikimedia.org/wiki/File:Unawatuna.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p3912828.webp | [Beach of Arugam Bay.jpg](https://commons.wikimedia.org/wiki/File:Beach_of_Arugam_Bay.jpg) | Dennis Sylvester Hurd | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | 
+| p3794525.webp | [Fort Fredrick, entrance.JPG](https://commons.wikimedia.org/wiki/File:Fort_Fredrick,_entrance.JPG) | AntanO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p30868441.webp | [Jaffna Fort (1).jpg](https://commons.wikimedia.org/wiki/File:Jaffna_Fort_%281%29.jpg) | Rehman Abubakr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p44367784.webp | [Mannar Fort (43350481210).jpg](https://commons.wikimedia.org/wiki/File:Mannar_Fort_%2843350481210%29.jpg) | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p31038701.webp | [Matale aluviharaya.jpg](https://commons.wikimedia.org/wiki/File:Matale_aluviharaya.jpg) | Zsandeep | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p3770695.webp | [Nallur Kandasamy front entrance.jpg](https://commons.wikimedia.org/wiki/File:Nallur_Kandasamy_front_entrance.jpg) | Gane Kumaraswamy | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | 
+| p20858650.webp | [Nillaveli Beach.JPG](https://commons.wikimedia.org/wiki/File:Nillaveli_Beach.JPG) | Anton 17 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p6144068.webp | [Public Library, Jaffna.JPG](https://commons.wikimedia.org/wiki/File:Public_Library,_Jaffna.JPG) | Anton Croos | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p3794399.webp | [Spiritual 16.jpg](https://commons.wikimedia.org/wiki/File:Spiritual_16.jpg) | Shamli071 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p35494353.webp | [Batticaloa Portuguese (dutch) fort.jpg](https://commons.wikimedia.org/wiki/File:Batticaloa_Portuguese_%28dutch%29_fort.jpg) | Anton Croos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p3901707.webp | [Jetavanaramaya Stupa profile.jpg](https://commons.wikimedia.org/wiki/File:Jetavanaramaya_Stupa_profile.jpg) | Wimukthi Bandara | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p47860686.webp | [Kalautara Bodhiya 1.jpg](https://commons.wikimedia.org/wiki/File:Kalautara_Bodhiya_1.jpg) | SWR2.9 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p3589170.webp | [Mihintale Rock.jpg](https://commons.wikimedia.org/wiki/File:Mihintale_Rock.jpg) | Dennis Sylvester Hurd | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | 
+| p1447684.webp | [Photograph of Jaya Sri Maha Bodhi Anuradhapura Sri Lanka.jpg](https://commons.wikimedia.org/wiki/File:Photograph_of_Jaya_Sri_Maha_Bodhi_Anuradhapura_Sri_Lanka.jpg) | A Derivative Work by MediaJet , from Images Credited above. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| p23317820.webp | [Pigeon Island National Park, Trincomalee.jpg](https://commons.wikimedia.org/wiki/File:Pigeon_Island_National_Park,_Trincomalee.jpg) | AntanO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p29021195.webp | [Kataragama Maha Devale.jpg](https://commons.wikimedia.org/wiki/File:Kataragama_Maha_Devale.jpg) | Ghostface Buddha | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | 
+| p20839046.webp | [Laxapana falls 1.JPG](https://commons.wikimedia.org/wiki/File:Laxapana_falls_1.JPG) | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p31701099.webp | [Sri lanka planetarium.jpg](https://commons.wikimedia.org/wiki/File:Sri_lanka_planetarium.jpg) | Anufdo | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p13946772.webp | [Botanical Garden of Peradeniya 03.jpg](https://commons.wikimedia.org/wiki/File:Botanical_Garden_of_Peradeniya_03.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p2275138.webp | [Dehiwala-Mount Lavania.jpg](https://commons.wikimedia.org/wiki/File:Dehiwala-Mount_Lavania.jpg) | Y2 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p20858910.webp | [Fishing in pottuvil, Sri lanka.jpg](https://commons.wikimedia.org/wiki/File:Fishing_in_pottuvil,_Sri_lanka.jpg) | Shamli071 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| p20862377.webp | [Lighthouse, Talaimannar.jpg](https://commons.wikimedia.org/wiki/File:Lighthouse,_Talaimannar.jpg) | Adam Jones | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | 
+| p496799.webp | [NuwaraEliya from top.jpg](https://commons.wikimedia.org/wiki/File:NuwaraEliya_from_top.jpg) | Abdul malik77 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| p9852458.webp | [SL Colombo asv2020-01 img10 National Museum.jpg](https://commons.wikimedia.org/wiki/File:SL_Colombo_asv2020-01_img10_National_Museum.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| p29542507.webp | [SL Colombo asv2020-01 img22 Jami Ul-Alfar Mosque.jpg](https://commons.wikimedia.org/wiki/File:SL_Colombo_asv2020-01_img22_Jami_Ul-Alfar_Mosque.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| p43121672.webp | [SL Colombo asv2020-01 img01 Wolvendaal Church.jpg](https://commons.wikimedia.org/wiki/File:SL_Colombo_asv2020-01_img01_Wolvendaal_Church.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| p23210032.webp | [SL Ella asv2020-01 img01 Ravana Falls.jpg](https://commons.wikimedia.org/wiki/File:SL_Ella_asv2020-01_img01_Ravana_Falls.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| p24362778.webp | [SL Kandy asv2020-01 img33 Sacred Tooth Temple.jpg](https://commons.wikimedia.org/wiki/File:SL_Kandy_asv2020-01_img33_Sacred_Tooth_Temple.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| p20959070.webp | [SL NuwaraEDistrict asv2020-01 img08 Lower Ramboda Falls.jpg](https://commons.wikimedia.org/wiki/File:SL_NuwaraEDistrict_asv2020-01_img08_Lower_Ramboda_Falls.jpg) | A.Savin | [Free Art License 1.3](https://artlibre.org/licence/lal/en/) | 
+| pc71-0b.webp | [A view of Colombo's dramatic skyline at dusk.jpg](https://commons.wikimedia.org/wiki/File:A_view_of_Colombo%27s_dramatic_skyline_at_dusk.jpg) | Thilina Alagiyawanna | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | 
+| pc71-3.webp | [Galle Fort Light House.jpg](https://commons.wikimedia.org/wiki/File:Galle_Fort_Light_House.jpg) | Nipuna Gamage | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-4.webp | [Sri Lanka, Bentota, beach (2).JPG](https://commons.wikimedia.org/wiki/File:Sri_Lanka,_Bentota,_beach_%282%29.JPG) | Vincent van Zeijst | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-5.webp | [Sri Pada.JPG](https://commons.wikimedia.org/wiki/File:Sri_Pada.JPG) | Bourgeois | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | 
+| pc71-6.webp | [Elephant Herd Yala National Park.jpg](https://commons.wikimedia.org/wiki/File:Elephant_Herd_Yala_National_Park.jpg) | Adbar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-7.webp | [Minneriya elephants 1.jpg](https://commons.wikimedia.org/wiki/File:Minneriya_elephants_1.jpg) | Javith Dulnita | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) | 
+| pc71-8.webp | [Parc national de Uda Walawa Sri-Lanka (4).jpg](https://commons.wikimedia.org/wiki/File:Parc_national_de_Uda_Walawa_Sri-Lanka_%284%29.jpg) | PIERRE ANDRE LECLERCQ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-9.webp | [Kaudulla National Park (30661269788).jpg](https://commons.wikimedia.org/wiki/File:Kaudulla_National_Park_%2830661269788%29.jpg) | David Stanley from Nanaimo, Canada | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| pc71-10b.webp | [Pinnawala 01.jpg](https://commons.wikimedia.org/wiki/File:Pinnawala_01.jpg) | Bernard Gagnon | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-11.webp | [WilpattuNationalPark-April2014 (3).JPG](https://commons.wikimedia.org/wiki/File:WilpattuNationalPark-April2014_%283%29.JPG) | Rehman Abubakr | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-14.webp | [Wasgamuwa Peacock.JPG](https://commons.wikimedia.org/wiki/File:Wasgamuwa_Peacock.JPG) | Chamara Ratnaweera | [Public domain](https://creativecommons.org/publicdomain/mark/1.0/) | 
+| pc71-15.webp | [Kumana National Park (Okanda).JPG](https://commons.wikimedia.org/wiki/File:Kumana_National_Park_%28Okanda%29.JPG) | AntanO | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-17.webp | [Udawalawe Elephant Transit Home 2017-10-27 (8).jpg](https://commons.wikimedia.org/wiki/File:Udawalawe_Elephant_Transit_Home_2017-10-27_%288%29.jpg) | Z thomas | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-18.webp | [Entrance of the Pinnawala Open Zoo.jpg](https://commons.wikimedia.org/wiki/File:Entrance_of_the_Pinnawala_Open_Zoo.jpg) | Gihan Jayaweera | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-25b.webp | [Ruwanwelisaya front view.jpg](https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_front_view.jpg) | AKS.9955 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-33.webp | [Sailboats near Brown Beach Hotel, Negombo, Sri Lanka.jpg](https://commons.wikimedia.org/wiki/File:Sailboats_near_Brown_Beach_Hotel,_Negombo,_Sri_Lanka.jpg) | Indi Samarajiva from Colombo, Sri Lanka | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 
+| pc71-57.webp | [Lankathilaka Vhihara - Le temple.JPG](https://commons.wikimedia.org/wiki/File:Lankathilaka_Vhihara_-_Le_temple.JPG) | BluesyPete | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-64.webp | [20160128 Sri Lanka 4132 Sinharaja Forest Preserve sRGB (25674474901).jpg](https://commons.wikimedia.org/wiki/File:20160128_Sri_Lanka_4132_Sinharaja_Forest_Preserve_sRGB_%2825674474901%29.jpg) | Dan Lundberg | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | 
+| pc71-65.webp | [Knuckles Range.JPG](https://commons.wikimedia.org/wiki/File:Knuckles_Range.JPG) | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-78.webp | [Buda de Avukana - 03.jpg](https://commons.wikimedia.org/wiki/File:Buda_de_Avukana_-_03.jpg) | Carlos Delgado | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-85.webp | [Hanthana range.JPG](https://commons.wikimedia.org/wiki/File:Hanthana_range.JPG) | Astronomyinertia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-89.webp | [Badulla Clock Tower.JPG](https://commons.wikimedia.org/wiki/File:Badulla_Clock_Tower.JPG) | L Manju | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-103.webp | [Sea Fishing, Batticaloa.jpg](https://commons.wikimedia.org/wiki/File:Sea_Fishing,_Batticaloa.jpg) | Anton Croos | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-b0.webp | [Aberdeen falls sri lanka.JPG](https://commons.wikimedia.org/wiki/File:Aberdeen_falls_sri_lanka.JPG) | Hasindu2008 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | 
+| pc71-b2.webp | [Bomburu ella falls.jpg](https://commons.wikimedia.org/wiki/File:Bomburu_ella_falls.jpg) | Buddhika Mawella | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | 
+| pc71-b6.webp | [Gartmore Waterfall.jpg](https://commons.wikimedia.org/wiki/File:Gartmore_Waterfall.jpg) | D.V.Mervin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-b8.webp | [Dehiwala Zoo Museum.jpg](https://commons.wikimedia.org/wiki/File:Dehiwala_Zoo_Museum.jpg) | A-wiki-guest-user | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | 
+| pc71-b11.webp | [Coconut Tree Hill, Sri Lanka.jpg](https://commons.wikimedia.org/wiki/File:Coconut_Tree_Hill,_Sri_Lanka.jpg) | Sergei Gussev | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | 

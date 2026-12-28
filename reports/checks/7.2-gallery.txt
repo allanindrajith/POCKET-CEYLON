@@ -1,0 +1,6 @@
+Chromium 158.0.8127.0 [local build]
+Signature scene False
+Wild / managed care, filtered gallery + Back + Forward, comparison, singleton, no results, zoo, walk, reload, invalid slug OK
+Mobile 360 800 filters, navigation, bounds and interaction OK
+Mobile 390 844 filters, navigation, bounds and interaction OK
+Errors [] external []

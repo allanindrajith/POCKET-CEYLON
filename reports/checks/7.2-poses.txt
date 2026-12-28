@@ -1,0 +1,13 @@
+['elephant', 8, 54]
+['leopard', 4, 36]
+['sloth-bear', 4, 36]
+['spotted-deer', 4, 36]
+['sambar', 4, 36]
+['macaque', 3, 36]
+['crocodile', 0, 36]
+['peafowl', 0, 36]
+['junglefowl', 0, 36]
+['turtle', 0, 36]
+['dolphin', 0, 36]
+['blue-whale', 0, 36]
+Anchors stayed fixed through 450 poses. All transforms finite.

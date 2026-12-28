@@ -1,0 +1,5 @@
+Bentota label drag, outside release, interrupted drag, reset, rotate, pan and 36 nearby places passed.
+Stop added and camera retained 2.048
+Off-route pins, district/interest/search, selected stop, zoom after route edit and view switch, eight map links and bookmark PDF passed.
+Phone viewport list, opening a place and unchanged route passed.
+No external requests or uncaught browser exceptions.

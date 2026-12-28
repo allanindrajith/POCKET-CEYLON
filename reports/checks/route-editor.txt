@@ -1,0 +1,7 @@
+One click swap, undo, typed Done and first result commit OK 1366
+Steady swap target, blur, Enter, Tab, swap while typing and fast changes OK 1366
+Rejected duplicate and unknown, Esc recovery, local name, reload OK 1366
+One click swap, undo, typed Done and first result commit OK 390
+Steady swap target, blur, Enter, Tab, swap while typing and fast changes OK 390
+Rejected duplicate and unknown, Esc recovery, local name, reload OK 390
+No JS errors or external requests

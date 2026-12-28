@@ -1,0 +1,7 @@
+All 25 district totals match 21448 points
+Desktop confirmed pin and road offset ['Distance', '221.5 km', 'Driving', '4 h 36 min', 'Arrival', '12:36']
+Desktop district, area, sight, transport, start, destination and stop all selected
+Route search, pin refresh persistence, place pin, typed coordinates, radius, cancellation and Escape passed
+Mobile confirmed pin and road offset ['Distance', '221.5 km', 'Driving', '4 h 36 min', 'Arrival', '12:36']
+Mobile district, area, sight, transport, start, destination and stop all selected
+Browser errors [] external calls []

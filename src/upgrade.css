@@ -1,0 +1,725 @@
+/* Four views share one reading column. The scene and geographic map stay independent. */
+:root {
+  --spruce: #073941;
+  --pollen: #ffda83;
+  --muted: #c4e3dd;
+}
+@media (min-width: 990px) {
+  .app.work {
+    --header: 76px;
+  }
+  .desk {
+    --side: clamp(370px, 28.2vw, 444px);
+  }
+  .desk .body-scroll {
+    padding-inline: clamp(19px, 1.55vw, 28px);
+  }
+  .desk .deskTop {
+    padding-inline: clamp(19px, 1.55vw, 28px);
+  }
+}
+.desk .sidebar {
+  background: linear-gradient(154deg, #0d444b 0, #093942 37%, #062f39);
+}
+.desk .body-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #85aaa588 transparent;
+}
+.desk .chipbar {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 6px;
+}
+.desk .chipbar button {
+  min-height: 40px;
+  font-size: 13px;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.3;
+  padding-inline: 11px;
+}
+.desk :is(.switchLayer, .pcBtn, .pcRow .rowmain, .deskTop button, .savePc, .link, .circleAdd) {
+  min-height: 44px;
+}
+.desk .savePc {
+  min-width: 44px;
+}
+.desk label.confirmRoad,
+.confirmRoad {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 500;
+  min-height: 44px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.confirmRoad input {
+  width: 19px !important;
+  height: 19px;
+  accent-color: var(--gold);
+  margin: 0 !important;
+}
+.directoryButton.nearButton {
+  margin: 0;
+  display: flex;
+  flex: 1 1 0;
+  gap: 8px;
+  min-height: 46px;
+  font-size: 14px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  padding: 8px;
+  background: #ffffff0a;
+}
+.nearButton > span:first-child {
+  width: auto;
+  height: auto;
+  padding: 0;
+  background: none;
+}
+.nearButton > span:nth-child(2) {
+  flex: initial;
+}
+.nearButton b {
+  font-size: 14px;
+}
+.nearButton small,
+.nearButton > svg {
+  display: none;
+}
+.desk .pcField {
+  margin-block: 12px 8px;
+}
+.desk :is(.pcBtn, .pcField, select) {
+  font-size: 14px;
+  border-radius: 13px;
+}
+.desk .pcBtn.gold,
+.desk .chipbar button[aria-pressed='true'] {
+  background: var(--pollen);
+  color: #103b3d;
+}
+.browse4 .pcRow {
+  gap: 0;
+  min-height: 98px;
+  border-bottom: 1px solid #ffffff20;
+  margin: 0;
+}
+.browse4 .rowmain {
+  gap: 13px;
+  flex: 1;
+  max-width: calc(100% - 44px);
+  text-align: left;
+}
+.browse4 .thumb {
+  width: clamp(78px, 6.2vw, 106px);
+  height: 75px;
+  flex: none;
+  border-radius: 13px;
+  box-shadow: inset 0 0 0 1px #fbf5db33;
+}
+.browse4 .thumb img {
+  transition: transform 0.28s;
+}
+.browse4 .rowmain:hover img {
+  transform: scale(1.06);
+}
+.desk .browse4 .rowmain strong {
+  font-size: 16px;
+  line-height: 1.24;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.desk .browse4 .rowmain small {
+  font-size: 13px;
+  color: #bee1dc;
+  margin-top: 5px;
+  line-height: 1.32;
+}
+.browse4 .reason {
+  display: block;
+  font-size: 13px;
+  color: #ffe2ac;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 100%;
+  margin-top: 4px;
+}
+.browseCount {
+  margin: 18px 0 2px;
+  padding-bottom: 8px;
+  border-bottom: var(--line2);
+  font-size: 14px;
+}
+.browseCount small {
+  font-size: 14px;
+}
+.filterSheet {
+  padding-block: 6px 15px;
+  border-bottom: var(--line2);
+}
+.desk .vignetteCard,
+.vignetteCard {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  background-size: 600% 600%;
+  background-repeat: no-repeat;
+}
+.desk .shelf .vignetteCard {
+  position: absolute;
+  inset: 0;
+}
+.desk .heroArt .vignetteCard {
+  position: absolute;
+  inset: 0;
+}
+.endpointStrip,
+.routeStrip,
+.coastal,
+.coastSample,
+.rcBtns,
+.routeCard,
+.railCards,
+.readingActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.coastal,
+.coastSample,
+.endpointStrip,
+.routeStrip {
+  width: 100%;
+  text-align: left;
+  min-height: 46px;
+  padding: 7px 0;
+  border-block: var(--line2);
+  font-size: 15px;
+  line-height: 1.35;
+}
+.endpointStrip,
+.coastal {
+  justify-content: space-between;
+}
+.endpointStrip span,
+.coastal svg,
+.rcBtns svg,
+.readingActions button {
+  color: var(--gold);
+}
+.coastal span {
+  flex: 1;
+}
+.coastal small,
+.railCards small {
+  display: block;
+  font-size: 13px;
+}
+.coastSample {
+  padding: 10px 0;
+  color: #fff4d0;
+}
+.coastSample span:nth-child(2) {
+  flex: 1;
+}
+.coastSample img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+.featureRail h3 {
+  font-size: 21px;
+  margin-top: 12px;
+}
+.railCards {
+  position: relative;
+  align-items: stretch;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: #acdcd450 transparent;
+  margin-bottom: 8px;
+  padding: 1px 0 5px;
+  overscroll-behavior-x: contain;
+}
+.railCards article {
+  position: relative;
+  flex: 0 0 77%;
+  overflow: hidden;
+  border-radius: 15px;
+  scroll-snap-align: start;
+  min-height: 140px;
+  background: #1c6268;
+}
+.railCards article > button:first-child,
+.railCards article > button:first-child > img,
+.railCards .vignetteCard {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.railCards article > button:first-child > span:last-child {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 32px 13px 10px;
+  background: linear-gradient(transparent, #00242ce8 53%, #00242c);
+  text-align: left;
+}
+.railCards article > .savePc {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  background: #022c36d9;
+  border-radius: 50%;
+  color: white;
+  min-height: 40px;
+  min-width: 40px;
+}
+.railCards strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.22;
+}
+.railCards article.active {
+  outline: 1px solid #fee7a9;
+  outline-offset: -1px;
+}
+.railCards article:focus-within {
+  outline: 3px solid var(--gold);
+  outline-offset: -3px;
+}
+.routeCard {
+  position: absolute;
+  left: 22px;
+  bottom: 38px;
+  width: min(472px, calc(100% - 115px));
+  max-width: 50%;
+  padding: 10px 14px 10px 10px;
+  gap: 16px;
+  background: #052f39f5;
+  box-shadow: 0 15px 30px #01242d33;
+  border: 1px solid #dbfbff55;
+  border-radius: 22px;
+}
+.routeCard .rcArt {
+  align-self: stretch;
+  flex: 0 0 26%;
+  overflow: hidden;
+  border-radius: 15px;
+  position: relative;
+}
+.rcArt img,
+.rcArt .vignetteCard {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.routeCard > div {
+  flex: 1;
+  min-width: 0;
+}
+.routeCard .sectionline {
+  margin: -5px 0 0;
+}
+.routeCard strong {
+  font-family: Book, LocalSI, LocalTA, serif;
+  font-size: 22px;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+.desk .routeCard p {
+  margin: 6px 0 10px;
+  font-size: 13px;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.rcBtns {
+  justify-content: space-between;
+  gap: 3px;
+}
+.rcBtns button {
+  min-height: 44px;
+}
+.rcBtns .pcBtn {
+  font-size: 13px;
+  padding: 8px 10px;
+  gap: 4px;
+}
+.rcBtns .gold svg {
+  color: var(--spruce);
+}
+.rcBtns button:not(.pcBtn) {
+  min-width: 33px;
+}
+.routeStrip {
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  padding-block: 12px;
+  color: #ffe0a0;
+}
+.visitedTime {
+  margin: 12px 0 16px;
+  font-size: 17px;
+  color: var(--pollen);
+}
+.navIdeas {
+  margin: 0;
+  border-bottom: var(--line2);
+}
+.navIdeas button {
+  font-size: 14px;
+}
+.contextClose {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  min-height: 44px;
+  background: var(--a);
+  padding: 9px 16px;
+  border-radius: 35px;
+}
+.playingRoute.scenery .floatRoute {
+  left: auto;
+  right: 16px;
+}
+.dirChoice .roadChoices {
+  height: auto;
+  min-height: 40px;
+  max-width: 100%;
+  padding: 6px 9px;
+  font-size: 14px;
+  background: #073742;
+  border-radius: 10px;
+  border: 1px solid #ffffff45;
+}
+.readingActions {
+  flex-wrap: wrap;
+  gap: 4px 15px;
+}
+.readingActions button,
+.geoDiagnostic summary {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 14px;
+}
+.crosshair {
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #232f39;
+  text-shadow: 0 0 2px white;
+  font-size: 42px;
+  line-height: 1;
+}
+.geoDiagnostic {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.geoDiagnostic summary {
+  color: var(--muted);
+}
+.geoDiagnostic summary:before {
+  content: '＋';
+  margin-right: 7px;
+}
+.geoDiagnostic[open] summary:before {
+  content: '−';
+}
+@media (max-width: 1230px), (max-height: 620px) {
+  .routeCard {
+    display: none;
+  }
+}
+@media (max-width: 790px) {
+  .desk .chipbar button {
+    min-height: 44px;
+    font-size: 14px;
+  }
+  .desk .browse4 .pcRow {
+    min-height: 92px;
+  }
+  .desk .browse4 .rowmain {
+    gap: 10px;
+  }
+  .desk .browse4 .thumb {
+    width: 70px;
+    height: 66px;
+  }
+  .desk .browse4 .rowmain strong {
+    font-size: 15px;
+  }
+  .desk .railCards article {
+    min-height: 116px;
+  }
+  .desk .featureRail h3 {
+    font-size: 19px;
+  }
+  .desk .pcField input {
+    font-size: 16px !important;
+  }
+  .desk .deskTop .handle {
+    width: 60px;
+  }
+  .desk .navIdeas button {
+    font-size: 13px;
+  }
+  .desk .discovery h2 {
+    font-size: 24px;
+  }
+  .desk .routeStrip {
+    font-size: 14px;
+    line-height: 1.2;
+  }
+  .playingRoute.scenery .floatRoute {
+    right: 7px;
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+  .desk .contextClose {
+    right: 8px;
+    top: 9px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .desk .browse4 .thumb {
+    width: 61px;
+    height: 62px;
+  }
+  .desk .browse4 .rowmain small,
+  .desk .browse4 .reason {
+    font-size: 12px;
+  }
+  .desk .railCards article {
+    flex-basis: 86%;
+  }
+  .desk .discovery .pcBtn {
+    font-size: 13px;
+  }
+  .desk .deskTop .handle {
+    width: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .browse4 .rowmain:hover img {
+    transform: none;
+  }
+}
+
+.directoryButton.nearButton small,
+.nearButton > svg {
+  display: none !important;
+}
+.directoryButton.nearButton > span {
+  flex: none !important;
+}
+.directoryButton.nearButton > span:first-child {
+  width: 22px !important;
+  height: 22px !important;
+  background: none !important;
+}
+.directory .dirChoice {
+  display: flex;
+  flex-direction: column;
+  max-height: min(53dvh, 430px);
+  overflow: hidden;
+}
+.directory .dirChoice .pickDetails {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 0 5px;
+}
+.directory .dirChoice .dirActs {
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+.directory .dirChoice .geoDiagnostic summary:before {
+  display: none;
+}
+.directory .dirChoice .readingActions {
+  gap: 6px;
+}
+.directory .dirChoice .readingActions button,
+.directory .dirChoice .geoDiagnostic summary {
+  min-height: 37px;
+  font-size: 13px;
+}
+.directory .dirChoice .confirmRoad {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.directory .dirChoice .pickTitle button {
+  margin: 0;
+}
+.directory .dirChoice .geoDiagnostic button {
+  line-height: 1.4;
+  padding: 6px 0;
+}
+.directory .pinHint,
+.directory .pinHint button {
+  pointer-events: auto;
+  min-height: 44px;
+}
+.directory .pinHint {
+  padding-block: 0;
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .directory .dirChoice {
+    max-height: min(46dvh, 410px);
+  }
+  .directory.isPicked:has(.geoDiagnostic) .nearFilter {
+    display: none;
+  }
+  .directory.isPicked:has(.geoDiagnostic) .directoryList {
+    display: none;
+  }
+  .directory.isPicked:has(.geoDiagnostic) .dirMap {
+    grid-area: 3/1/5/2;
+  }
+  .directory .dirChoice .pickTitle button {
+    height: 32px;
+    min-height: 32px;
+  }
+}
+@media (max-height: 520px) and (orientation: landscape) {
+  .directory .dirChoice {
+    max-height: 56dvh;
+  }
+}
+.app.work .wide-nav {
+  gap: clamp(16px, 2.2vw, 38px);
+}
+.app.work:not(:lang(en)) .wide-nav {
+  gap: 15px;
+}
+.desk .cityPin {
+  max-width: min(200px, 47vw);
+  white-space: normal;
+  font-size: 13px;
+  line-height: 1.2;
+}
+@media (max-width: 760px) {
+  .desk .cityPin {
+    max-width: 42vw;
+    font-size: 12px;
+  }
+}
+@media (min-width: 1231px) {
+  .routeCard {
+    width: min(442px, 46%);
+  }
+}
+.desk .railCards article.active {
+  border: 1px solid #ffdd93;
+}
+.desk .railCards .savePc {
+  color: white;
+}
+.desk .rcBtns > .pcBtn {
+  border-radius: 30px;
+}
+
+.clusterLabel {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff7de !important;
+  background: #063442ea;
+  padding: 6px 12px;
+  border-radius: 20px;
+  pointer-events: none;
+  font-size: 13px;
+}
+@media (max-width: 790px) {
+  .clusterLabel {
+    top: 12px;
+    bottom: auto;
+    left: auto;
+    right: 7px;
+    transform: none;
+    max-width: 40%;
+    font-size: 11px !important;
+    text-align: center;
+  }
+}
+@media (max-width: 450px) {
+  .desk .discovery .link {
+    white-space: normal;
+  }
+}
+.desk .deskTop button {
+  position: relative;
+}
+.desk .deskTop button.handle {
+  position: absolute;
+}
+@media (max-height: 530px) and (orientation: landscape) {
+  .desk .deskTop button.handle {
+    display: none;
+  }
+}
+
+.app .notice button {
+  min-height: 44px;
+  padding: 0 7px;
+  pointer-events: auto;
+  margin: -12px -5px -12px 8px;
+  text-decoration: underline;
+  font-weight: 700;
+  color: #ffdb82;
+}
+.desk .paceLine {
+  font-size: 13px;
+  color: #bdddde;
+  margin: 6px 0;
+}
+.desk .insetMap button .insetCaption {
+  border-radius: 8px;
+  padding: 5px 7px;
+}
+@media (max-width: 760px) {
+  .desk .insetMap button .insetCaption {
+    font-size: 0;
+    padding: 3px;
+    left: 2px;
+    gap: 0;
+  }
+  .desk .insetMap:has(.insetCaption) {
+    width: 111px;
+    height: 82px;
+  }
+}
+@media (min-width: 1240px) {
+  .app.work .notice {
+    bottom: auto;
+    top: calc(var(--header) + 20px);
+    left: auto;
+    right: 18px;
+    transform: none;
+    max-width: 25vw;
+    white-space: normal;
+    border-radius: 16px;
+    animation: none;
+  }
+}
+.desk .body-scroll:has(.endpointStrip) .routeSummary {
+  margin-bottom: 5px;
+}

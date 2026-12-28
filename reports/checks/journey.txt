@@ -1,0 +1,27 @@
+Desktop island 2447 ms
+Desktop dehiwala scene/rotate/map/back OK
+Desktop srijayewardenepurakotte scene/rotate/map/back OK
+Desktop avissawella scene/rotate/map/back OK
+Desktop negombo scene/rotate/map/back OK
+Desktop galle scene/rotate/map/back OK
+Desktop ella scene/rotate/map/back OK
+Desktop manual map adjustment and cancellation OK
+Desktop direct + suggestions ms 1656 Distance 166.1 km Driving 2 h 19 min Arrival 10:19  0 min visits · 0 min access · 2 h 19 min total
+Desktop coast Distance 161.8 km Driving 3 h 23 min Arrival 11:23  0 min visits · 0 min access · 3 h 23 min total
+Desktop light Distance 184.1 km Driving 2 h 46 min Arrival 11:23  30 min visits · 7 min access · 3 h 23 min total
+Desktop w195275709 Distance 192.1 km Driving 3 h 4 min Arrival 12:24  1 h 5 min visits · 15 min access · 4 h 24 min total
+Desktop PASS. Arrival, replay state, destination and visit order after reload
+Mobile island 3663 ms
+Mobile dehiwala scene/rotate/map/back OK
+Mobile srijayewardenepurakotte scene/rotate/map/back OK
+Mobile avissawella scene/rotate/map/back OK
+Mobile negombo scene/rotate/map/back OK
+Mobile galle scene/rotate/map/back OK
+Mobile ella scene/rotate/map/back OK
+Mobile manual map adjustment and cancellation OK
+Mobile direct + suggestions ms 1439 Distance 166.1 km Driving 2 h 19 min Arrival 10:19  0 min visits · 0 min access · 2 h 19 min total
+Mobile coast Distance 161.8 km Driving 3 h 23 min Arrival 11:23  0 min visits · 0 min access · 3 h 23 min total
+Mobile light Distance 184.1 km Driving 2 h 46 min Arrival 11:23  30 min visits · 7 min access · 3 h 23 min total
+Mobile w195275709 Distance 192.1 km Driving 3 h 4 min Arrival 12:24  1 h 5 min visits · 15 min access · 4 h 24 min total
+Mobile PASS. Arrival, replay state, destination and visit order after reload
+Script errors [] outside requests []

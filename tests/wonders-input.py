@@ -1,0 +1,88 @@
+"""Direct links, local translations, blocked storage, drag recovery, context loss and resource cleanup."""
+import os
+from wonders7 import a, sync_playwright, enter, ready, press, expect, shot, audio_off
+
+with sync_playwright() as sp:
+    b=sp.chromium.launch(executable_path=os.getenv('CHROMIUM_EXECUTABLE'),args=['--enable-unsafe-swiftshader','--use-gl=angle','--use-angle=swiftshader','--disable-dev-shm-usage'])
+    p=enter(b,'#wonders/elephant',1366,768)
+    c=ready(p,'elephant')
+    p.reload()
+    ready(p,'elephant')
+    p.wait_for_selector('#arrival',state='detached')
+    p.wait_for_timeout(850)
+    f=c.get_attribute('data-frame')
+    p.wait_for_timeout(350)
+    assert f==c.get_attribute('data-frame')
+    print('Direct scene, reload and reduced-motion pose OK',flush=True)
+    shot(p,'elephant')
+    p.locator('.cw-toolbar button[aria-label="Model details"]').click()
+    pin=p.locator('.cw-pin:visible').first
+    pin.wait_for()
+    for what,button,origin in [('orbit','left',pin),('pan','right',c),('orbit','left',c)]:
+        box=origin.bounding_box()
+        x,y=box['x']+box['width']/2,box['y']+box['height']/2
+        old=c.get_attribute('data-orbit')
+        p.mouse.move(x,y)
+        p.mouse.down(button=button)
+        p.mouse.move(x+70,y+15,steps=4)
+        expect(c).to_have_attribute('data-gesture',what)
+        if origin==pin:
+            p.mouse.move(230,215,steps=2)
+        elif what=='pan':
+            p.evaluate("window.dispatchEvent(new Event('blur'))")
+        else:
+            p.evaluate("window.dispatchEvent(new PointerEvent('pointercancel',{pointerId:1}))")
+        p.mouse.up(button=button)
+        assert not c.get_attribute('data-gesture')
+        if what=='orbit': expect(c).not_to_have_attribute('data-orbit',old)
+    print('Hotspot drag, release outside, right button pan, blur and pointer cancel OK',flush=True)
+    press(p,'Power saver')
+    ready(p,'elephant')
+    c.evaluate("el=>el.getContext('webgl2').getExtension('WEBGL_lose_context').loseContext()")
+    expect(p.locator('.cw-player')).to_have_attribute('data-status','fallback')
+    press(p,'Retry 3D')
+    ready(p,'elephant')
+    print('Power saver and WebGL loss/retry OK',flush=True)
+    p.locator('.cw-title button').first.click()
+    ready(p,'sri-pada')
+    p.set_viewport_size({'width':390,'height':844})
+    for lang,words in [('si','ශ්‍රී පාදය'),('ta','சிவனொளிபாத மலை')]:
+        p.locator('header select.lang').select_option(lang)
+        expect(p.locator('.cw-copy h1')).to_have_text(words)
+        p.locator('.cw-search input').fill(words)
+        expect(p.locator('.cw-card[data-scene=sri-pada]')).to_have_count(1)
+        p.locator('.cw-page').evaluate("el=>el.scrollTop=0")
+        ready(p,'sri-pada')
+        shot(p,lang)
+    p.close()
+    print('Sinhala and Tamil scene name and search OK',flush=True)
+    p=enter(b,'#wonders',1366,768,'''const write=Storage.prototype.setItem
+Storage.prototype.setItem=function(k,v){
+ if (k.startsWith('pc-wonders-v1:')) throw new Error('disabled')
+ return write.call(this,k,v)
+}''')
+    ready(p,'sri-pada')
+    p.locator('.cw-toolbar .lucide-bookmark').click()
+    expect(p.locator('.cw-browser [role=status]')).to_contain_text('session')
+    p.locator('.cw-title .cw-outline').click()
+    expect(p.locator('.cw-card')).to_have_count(1)
+    for _ in range(3):
+        p.locator('.cw-page').evaluate("el=>el.scrollTop=0")
+        c=ready(p,'sri-pada')
+        press(p,'Sound')
+        press(p,'Play')
+        p.wait_for_timeout(340)
+        handle=c.element_handle()
+        p.locator('.wide-nav button').first.click()
+        expect(p.locator('.cw-web canvas')).to_have_count(0)
+        audio_off(p)
+        frame=handle.get_attribute('data-frame')
+        p.wait_for_timeout(300)
+        assert not handle.evaluate('el=>el.isConnected')
+        assert frame==handle.get_attribute('data-frame')
+        p.go_back()
+        expect(p.locator('.cw-card')).to_have_count(1)
+    print('Session-only favourites, three active switches, audio and frame cleanup OK',flush=True)
+    b.close()
+    print('Errors',a.errors,'external',a.external)
+    assert not a.errors and not a.external

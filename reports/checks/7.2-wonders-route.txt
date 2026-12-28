@@ -1,0 +1,9 @@
+Chromium 158.0.8127.0 [local build]
+Before 5 ('Distance\n563.5 km\nDriving\n10 h 8 min\nArrival\n21:01\n\n2 h 10 min visits · 43 min access · 13 h 1 min total', '2.048', '0.0850', 203) ['Minneriya National Park entrance', 'Wasgamuwa National Park · main entrance', 'Yapahuwa', 'Pinnawala Elephant Orphanage', 'Dambulla Cave Temple', 'Devon Falls', 'Wilpattu National Park · Hunuwilagama entrance', 'Panduwasnura', 'Kekirawa']
+Route, labels, storage, scroll, camera and schedule restored
+Matching PDF with seven links
+Road scale restored 51.3679px 10 km
+Bentota selection and yaw restored 1.1265
+Destinations district restored
+Paused island story, opt-in sound and resumption OK
+Errors [] external []

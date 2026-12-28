@@ -1,0 +1,27 @@
+districts 25 and restored filters
+reversal Distance
+221.5 km
+Driving
+4 h 36 min
+Arrival
+12:36
+
+0 min visits · 0 min access · 4 h 36 min total
+morning Distance
+224.8 km
+Driving
+4 h 45 min
+Arrival
+08:54 +1d
+
+35 min visits · 10 min access · 24 h 54 min total
+shorter Distance
+731 m
+Walking
+10 min
+Arrival
+08:26
+
+16 min visits · 0 min access · 26 min total
+Restored earlier drive after taking a city walk
+JSON export import OK

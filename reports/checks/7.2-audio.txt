@@ -1,0 +1,5 @@
+All 21 English MP3s decoded, seconds 238.5
+Playback, seeking, captions, switching, speed, Escape, text fallback OK at 1500 900
+Playback, seeking, captions, switching, speed, Escape, text fallback OK at 390 844
+Missing MP3, transcript, retry, ambience and narration handover OK
+Simulated device speech uses local English, pause, resume and cancel OK

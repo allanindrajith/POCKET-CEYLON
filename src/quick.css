@@ -1,0 +1,684 @@
+.quickLaunch,
+.quickLaunch button,
+.qRibbon,
+.qRibbon button,
+.qField,
+.qHeading,
+.qHeading button,
+.pcTabs,
+.pcTabs button,
+.qRow,
+.qRow > button,
+.pcBreakdown,
+.pcBreakdown span,
+.pcApply > div,
+.pcGold,
+.findLinks,
+.findLinks button {
+  display: flex;
+  align-items: center;
+}
+.quickLaunch {
+  pointer-events: auto;
+  margin-top: 23px;
+  width: min(100%, 358px);
+  border-radius: 30px;
+  background: #f6f8ed;
+  color: #0a4147;
+  box-shadow: 0 8px 26px #00192130;
+  padding: 4px;
+  gap: 2px;
+}
+.quickLaunch button {
+  font-size: 14px;
+  font-weight: 700;
+  gap: 9px;
+  min-height: 42px;
+  padding: 0 12px;
+  border-radius: 24px;
+  justify-content: center;
+  line-height: 1.25;
+}
+.quickLaunch button:first-child {
+  flex: 1;
+  justify-content: flex-start;
+}
+.quickLaunch button:last-child {
+  background: #d5ebe4;
+}
+.quickLaunch button:hover {
+  background: #ffe29b;
+}
+.quickLaunch kbd {
+  margin-left: auto;
+  font: 600 13px DM;
+  color: #3a696b;
+  border: 1px solid #bdd1cb;
+  border-radius: 5px;
+  padding: 1px 6px;
+}
+.app .intro .homeActions {
+  margin-top: 16px;
+}
+.pcQuick {
+  margin: auto;
+  padding: 0;
+  border: 1px solid #acd8ce50;
+  border-radius: 25px;
+  background: #07313b;
+  color: #fffdf4;
+  width: min(640px, 94vw);
+  max-height: 92dvh;
+  max-width: none;
+  box-shadow: 0 30px 100px #00152080;
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+.pcQuick::backdrop {
+  background: #001b26a6;
+  backdrop-filter: blur(8px);
+}
+.pcQuick[open] {
+  animation: qin 0.23s ease-out;
+}
+@keyframes qin {
+  from {
+    opacity: 0;
+    transform: translateY(13px);
+  }
+}
+.pcInside {
+  display: flex;
+  flex-direction: column;
+  max-height: min(92dvh - 3px, 775px);
+  background: linear-gradient(150deg, #12515a 0%, #07343c 36%, #042b35 100%);
+}
+.pcQuick button:focus-visible,
+.quickLaunch button:focus-visible {
+  outline: 2px solid #ffbf44;
+  outline-offset: -3px;
+}
+.roundQ {
+  width: 40px;
+  height: 40px;
+  background: #052b36db;
+  border: 1px solid #d6fff44f;
+  border-radius: 100%;
+  display: grid;
+  place-items: center;
+  color: white;
+}
+.qClose {
+  position: absolute;
+  right: 16px;
+  top: 15px;
+  z-index: 3;
+}
+.pcTabs {
+  padding: 12px 64px 12px 16px;
+  gap: 4px;
+}
+.pcTabs button {
+  border-radius: 14px;
+  padding: 0 15px;
+  min-height: 44px;
+  justify-content: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 650;
+  color: #deefea;
+}
+.pcTabs button[aria-pressed='true'] {
+  background: #ffffff17;
+  color: #ffdb86;
+}
+.qBody {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 0 20px 17px;
+  scrollbar-width: thin;
+  scrollbar-color: #c2eee544 transparent;
+}
+.qBody:has(.pcDetail) {
+  padding: 0;
+}
+.qField {
+  flex: none;
+  border-radius: 17px;
+  margin: 1px 20px 11px;
+  background: #fffef6;
+  color: #104449;
+  gap: 12px;
+  padding: 0 17px;
+  min-height: 56px;
+}
+.qField input {
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+  font-weight: 550;
+}
+.qField input::placeholder {
+  color: #507076;
+}
+.qField:focus-within {
+  box-shadow: 0 0 0 3px #ffcc67;
+}
+.qPills {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  padding: 5px 0;
+}
+.qPills button,
+.qRibbon button {
+  font-size: 13px;
+  font-weight: 650;
+  padding: 9px 14px;
+  border-radius: 24px;
+  border: 1px solid #a2d6d247;
+}
+.qRibbon {
+  gap: 8px;
+  padding: 6px 0;
+}
+.qRibbon button {
+  gap: 7px;
+  min-height: 42px;
+}
+.qRibbon button:first-child {
+  background: #ffdb86;
+  color: #093740;
+}
+.qRibbon button:last-child {
+  background: #ffffff0a;
+}
+.qHeading {
+  justify-content: space-between;
+  gap: 12px;
+  margin: 13px 0 9px;
+  color: #ffda85;
+  font-size: 14px;
+}
+.qHeading h2,
+.pcCover h2 {
+  font:
+    500 32px/1.13 Book,
+    serif;
+  letter-spacing: -0.035em;
+  color: #fffdf4;
+  margin: 0;
+}
+.qHeading button {
+  color: #c9e8df;
+  gap: 6px;
+  min-height: 34px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.qRow,
+.pcTripVisits button {
+  width: 100%;
+  border-top: 1px solid #a6ded724;
+  font-size: 15px;
+  font-weight: 670;
+}
+.qRow > button:first-child {
+  flex: 1;
+  min-width: 0;
+  gap: 14px;
+  padding: 10px 0;
+  text-align: left;
+}
+.qRow .thumb,
+.pcTripVisits .thumb {
+  width: 78px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  overflow: hidden;
+  display: block;
+}
+.pcQuick .thumb img,
+.pcQuick .vignetteCard {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.qRow small,
+.pcTripVisits small,
+.qGrid small {
+  display: block;
+  margin-top: 4px;
+  font-weight: 500;
+  color: #bbd9d7;
+  font-size: 13px;
+}
+.qRow .savePc {
+  width: 44px;
+  height: 44px;
+  justify-content: center;
+  position: static;
+  color: #ffd57a;
+}
+.qRow[data-cursor='true'],
+.qRow:hover,
+.pcQuick button:hover:not(.pcGold, .qGrid button) {
+  background-color: #defaff11;
+}
+.qRibbon button:first-child:hover {
+  background: #ffebbd !important;
+}
+.qEmpty {
+  text-align: center;
+  padding: 22px 0;
+  font-size: 15px;
+}
+.qEmpty button {
+  display: block;
+  color: #ffda85;
+  margin: 18px auto;
+}
+.qGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin-top: 17px;
+}
+.qGrid button,
+.pcCover {
+  background-position: center;
+  background-size: cover;
+  border-radius: 18px;
+  text-align: left;
+  min-height: 166px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  border: 1px solid #abdace33;
+}
+.qGrid button:hover {
+  border-color: #ffda84;
+}
+.qGrid button span {
+  margin-bottom: auto;
+  padding: 5px 10px;
+  background: #062c36de;
+  font-size: 12px;
+  font-weight: 650;
+  color: #fff5d7;
+  border-radius: 20px;
+}
+.qGrid button b {
+  font:
+    520 22px/1.06 Book,
+    serif;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin-top: 22px;
+}
+.qGrid small {
+  color: white;
+}
+.pcCover {
+  height: 210px;
+  padding: 18px 22px;
+  border: 0;
+  border-radius: 0;
+}
+.pcCover .roundQ {
+  margin-bottom: auto;
+}
+.pcCover strong {
+  color: #ffdc8c;
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+.pcBreakdown {
+  gap: 20px;
+  flex-wrap: wrap;
+  background: #00222b96;
+  padding: 15px 22px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.pcBreakdown span {
+  gap: 8px;
+}
+.pcBreakdown svg {
+  color: #ffdc8c;
+}
+.pcTripVisits,
+.pcDetail > p {
+  margin: 0 22px;
+}
+.pcTripVisits button {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  text-align: left;
+  gap: 12px;
+  padding: 12px 0;
+}
+.pcTripVisits button[aria-pressed='false'] span {
+  opacity: 0.62;
+}
+.pcTripVisits i {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  border: 1px solid #b9ddd7;
+  display: grid;
+  place-items: center;
+}
+.pcTripVisits button[aria-pressed='true'] i {
+  background: #ffd476;
+  color: #07333d;
+  border: none;
+}
+.pcDetail p {
+  line-height: 1.5;
+  font-size: 13px;
+  color: #c2dfdf;
+}
+.pcDetail .pcApply p {
+  margin: 0 0 12px;
+  color: #ffde9c;
+  font-size: 15px;
+}
+.pcApply {
+  position: sticky;
+  bottom: 0;
+  padding: 14px 20px 18px;
+  background: #042b35;
+  border-top: 1px solid #ffffff2a;
+  margin-top: 14px;
+  z-index: 2;
+}
+.pcApply > div {
+  gap: 18px;
+}
+.pcGold {
+  gap: 10px;
+  justify-content: center;
+  min-height: 48px;
+  flex: 1;
+  background: #ffda83;
+  color: #07333c;
+  border-radius: 28px;
+  font-weight: 750;
+}
+.pcGold:hover {
+  background: #ffeaac;
+}
+.findLinks {
+  gap: 8px;
+  margin: 10px 0;
+}
+.findLinks button {
+  min-height: 40px;
+  border: 1px solid #b8dddd45;
+  border-radius: 12px;
+  gap: 6px;
+  justify-content: center;
+  flex: 1;
+  font-size: 13px;
+  font-weight: 650;
+  color: #e5f9f4;
+}
+.findLinks button:first-child {
+  flex: 1.35;
+  color: #ffdc8c;
+  background: #f4c7650e;
+}
+.findLinks button[aria-pressed='true'] {
+  color: #07333c;
+  background: #ffdc8c;
+}
+.findLinks button:hover {
+  border-color: #ffdc8c;
+}
+.mapWarning {
+  background: #ffdc8c12;
+  border-left: 3px solid #ffdc8c;
+  padding: 10px 12px;
+  font-size: 14px !important;
+  color: #ffdfa0 !important;
+}
+@media (max-width: 1100px), (max-height: 680px) {
+  .quickLaunch kbd {
+    display: none;
+  }
+  .quickLaunch button {
+    padding: 0 9px;
+    font-size: 13px;
+    gap: 5px;
+    min-height: 38px;
+  }
+  .quickLaunch {
+    margin-top: 14px;
+  }
+}
+@media (max-width: 789px) and (orientation: portrait) {
+  .quickLaunch {
+    position: absolute;
+    top: calc(
+      var(--header) + 1.5vh + clamp(2.44rem, 10.58vw, 4.25rem) * 1.12 + 12px + env(safe-area-inset-top)
+    );
+    left: 50%;
+    translate: -50% 0;
+    width: min(85vw, 365px);
+    margin: 0;
+  }
+  .quickLaunch button:first-child {
+    justify-content: center;
+  }
+  .quickLaunch button:last-child {
+    flex: 0.85;
+  }
+  .quickLaunch button {
+    min-height: 37px;
+  }
+}
+@media (max-height: 700px) and (orientation: portrait) {
+  .app .intro h1 {
+    display: none;
+  }
+  .quickLaunch {
+    top: calc(var(--header) + 9px + env(safe-area-inset-top));
+  }
+}
+@media (max-height: 535px) and (orientation: landscape), (max-width: 830px) and (orientation: landscape) {
+  .quickLaunch {
+    max-width: 225px;
+  }
+  .quickLaunch button {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+  .quickLaunch button svg {
+    display: none;
+  }
+  .app .intro p,
+  .app .intro .eyebrow {
+    display: none;
+  }
+  .app .intro .homeActions {
+    margin-top: 8px;
+  }
+}
+@media (max-width: 560px) {
+  .pcQuick {
+    width: 96vw;
+    border-radius: 20px;
+  }
+  .qBody {
+    padding: 0 13px 14px;
+  }
+  .pcTabs {
+    padding: 12px 50px 10px 7px;
+    gap: 0;
+  }
+  .pcTabs button {
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .pcTabs button svg,
+  .qRibbon button > svg:last-child {
+    display: none;
+  }
+  .qClose {
+    right: 10px;
+    top: 13px;
+  }
+  .qField {
+    margin: 1px 13px 8px;
+    min-height: 49px;
+    padding: 0 11px;
+  }
+  .qField input {
+    font-size: 16px;
+  }
+  .qPills {
+    gap: 5px;
+  }
+  .qRibbon button,
+  .qPills button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  .qPills button {
+    min-height: 36px;
+  }
+  .qGrid {
+    gap: 8px;
+  }
+  .qGrid button {
+    padding: 10px;
+    min-height: 164px;
+    border-radius: 14px;
+  }
+  .qGrid button b {
+    font-size: 19px;
+  }
+  .qGrid button small {
+    font-size: 12px;
+  }
+  .qRow .thumb,
+  .pcTripVisits .thumb {
+    width: 60px;
+    height: 49px;
+  }
+  .pcTripVisits,
+  .pcDetail > p {
+    margin: 0 14px;
+  }
+  .pcTripVisits button {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .pcCover {
+    height: 158px;
+    padding: 13px;
+  }
+  .pcCover h2 {
+    font-size: 26px;
+  }
+  .pcBreakdown {
+    padding: 12px 14px;
+    font-size: 13px;
+    gap: 14px;
+  }
+  .pcApply {
+    padding: 10px 14px;
+  }
+}
+@media (max-height: 490px) {
+  .pcApply,
+  .qClose {
+    position: static;
+  }
+  .pcInside > .qClose {
+    position: absolute;
+  }
+  .qBody {
+    padding-bottom: 10px;
+  }
+  .pcCover {
+    height: 130px;
+  }
+  .pcTabs {
+    padding-block: 4px;
+  }
+  .qClose {
+    top: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pcQuick[open] {
+    animation: none;
+  }
+}
+.qGrid button b,
+.qHeading h2,
+.pcCover h2 {
+  font-family: Book, LocalSI, LocalTA, serif;
+}
+.qGrid button,
+.pcCover,
+.qRow,
+.pcTripVisits button {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.qGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+:lang(ta) .qGrid button b,
+:lang(si) .qGrid button b {
+  font-size: 17px;
+  line-height: 1.35;
+}
+:lang(ta) .pcCover h2,
+:lang(si) .pcCover h2 {
+  line-height: 1.4;
+  font-size: 23px;
+}
+@media (max-width: 560px) {
+  .qPills button {
+    padding-inline: 6px;
+  }
+  .qPills {
+    justify-content: space-between;
+  }
+  .qField input::placeholder {
+    font-size: 14px;
+  }
+  .qGrid button b {
+    font-size: 18px;
+  }
+}
+@media (max-width: 365px) {
+  .qGrid {
+    grid-template-columns: 1fr;
+  }
+  .qGrid button {
+    min-height: 130px;
+  }
+  .pcTabs button {
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  .qRibbon button {
+    font-size: 11px;
+    padding: 8px;
+  }
+  .qRibbon {
+    flex-wrap: wrap;
+  }
+}

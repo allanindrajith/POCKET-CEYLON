@@ -1,0 +1,798 @@
+/* A shared teal ocean, warm sand controls and a restrained raised atlas. */
+.app.work header {
+  left: 0;
+  right: 0;
+  padding-inline: var(--gutter);
+  background: linear-gradient(110deg, #042c35fa, #073a42fc 54%, #052b35fc);
+  box-shadow:
+    0 1px 0 #c3fff51a,
+    0 9px 34px #002f3b20;
+  border: 0;
+}
+.app.work .wide-nav button {
+  font-size: 15px;
+  letter-spacing: -0.015em;
+  font-weight: 600;
+}
+.app.work .wide-nav button[aria-current] {
+  color: #ffda88;
+}
+.app.work .brand {
+  letter-spacing: -0.045em;
+}
+.app.work .desk .sidebar {
+  background:
+    radial-gradient(ellipse 430px 340px at 6% 0, #12515a70, transparent),
+    linear-gradient(140deg, #073b43, #062b35 78%);
+  border-right: 1px solid #afe2df2b;
+  box-shadow: 8px 12px 46px #00272f40;
+}
+.desk .deskTop {
+  min-height: 53px;
+}
+.desk .sidebar :is(.pcBtn, .link, .swap, .savePc, .chipbar button, .pinPair button) {
+  transition:
+    background-color 0.15s,
+    box-shadow 0.15s,
+    border-color 0.15s,
+    transform 0.16s;
+}
+.desk .pcBtn.gold,
+.desk .dirPrimary {
+  color: #102f33;
+  font-weight: 730;
+  background: linear-gradient(110deg, #ffdc92, #ffcd6a);
+  border: 1px solid #ffe09d;
+  box-shadow:
+    0 5px 14px #021a2630,
+    inset 0 1px 0 #fffbde66;
+}
+.desk .pcBtn.gold:hover {
+  background: #ffe0a3;
+  box-shadow: 0 4px 18px #09343b3d;
+}
+.desk .pcBtn:not(:disabled):active {
+  transform: translateY(1px);
+}
+.desk .pinPair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 12px 0;
+}
+.pinPair button {
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: 7px;
+  gap: 7px;
+  background: #14535a99;
+  color: #fff3d6;
+  border: 1px solid #a2cac631;
+  font-size: 13px;
+  text-wrap: balance;
+  line-height: 1.35;
+  font-weight: 630;
+}
+.pinPair svg {
+  color: #ffda87;
+  flex-shrink: 0;
+}
+.pinPair button:hover {
+  background: #17616a;
+}
+.desk .endpoint {
+  background: #031f2944;
+  border-color: #b1ded639;
+  border-radius: 16px;
+}
+.desk .endpoint:focus-within {
+  border-color: #efc269;
+}
+.desk .points {
+  gap: 8px;
+}
+.desk .swap {
+  background: #12525b;
+  border-color: #65a09d;
+  color: #ffde9b;
+}
+.desk .routeSummary {
+  border-radius: 17px;
+  border-color: #f5ffef23;
+  background: linear-gradient(114deg, #0e4a52, #0a4049);
+}
+.desk .endpointStrip,
+.desk .coastal {
+  border-radius: 15px;
+}
+.desk .sidebar .featureRail .railCards article {
+  border-radius: 15px;
+}
+.desk .sidebar .railCards article.active {
+  border-color: #ffcd78;
+}
+.desk .sidebar .discovery .routeStrip {
+  background: none;
+  border: 0;
+  padding: 8px 0 14px;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 580;
+  line-height: 1.3;
+  color: #d0ece7;
+  border-bottom: 1px solid #9ecfce38;
+  border-radius: 0;
+}
+.routeStrip span:first-child,
+.routeStrip span:last-child {
+  color: #ffdf98;
+}
+.desk .discovery .sectionline > small {
+  color: #bee2d8;
+  letter-spacing: 0.025em;
+}
+.placeTitle {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin: 0 0 12px;
+}
+.desk .placeTitle h2 {
+  flex: 1;
+  min-width: 0;
+  font-size: clamp(29px, 2.35vw, 40px);
+  margin: 0;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.placeTitle .thumb {
+  width: 76px;
+  height: 68px;
+  border-radius: 17px;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 1px solid #ffedb355;
+}
+.placeTitle .thumb img,
+.placeTitle .vignetteCard {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.discovery .visitedTime {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 11px 15px;
+  border: 1px solid #aadec129;
+  background: linear-gradient(105deg, #135257, #103f44);
+  border-radius: 16px;
+  font-size: 16px;
+  margin: 12px 0;
+}
+.discovery .visitedTime div {
+  display: grid;
+  gap: 1px;
+}
+.discovery .visitedTime small {
+  font-size: 12px;
+  font-weight: 500;
+  color: #caebe2;
+}
+.discovery .visitedTime b {
+  font-size: 19px;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  color: #fff9e8;
+}
+.desk .visitedTime strong {
+  background: #ffdc7e1c;
+  border-radius: 20px;
+  padding: 6px 10px;
+  color: #ffda8c;
+  font-weight: 650;
+  font-size: 14px;
+}
+.desk .discovery .pair > .pcBtn {
+  min-height: 48px;
+}
+.desk .navIdeas button {
+  font-size: 13px;
+}
+.desk .discovery p.storyCopy {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #f7f9f0;
+}
+.desk .discovery .sub {
+  font-size: 14px;
+  line-height: 1.5;
+}
+.desk .scenery,
+.desk.scenery .worldpane {
+  background:
+    radial-gradient(ellipse at 55% 40%, #22b6b454, #044757a8 75%, #011f2eb8),
+    url('/art/ocean.webp') center/cover;
+}
+.app .raised .worldpane {
+  background:
+    radial-gradient(ellipse 60% 78% at 51% 48%, #39b7ac74, #08526366 58%, #031f30b3 104%),
+    linear-gradient(116deg, #06566577, #04374b98),
+    url('/art/ocean.webp') center/cover;
+  container-type: size;
+}
+.app.tone-1 .raised .worldpane {
+  background:
+    radial-gradient(ellipse 60% 80% at 56% 42%, #efa77344, #472d43a8 78%),
+    linear-gradient(#922e3244, #06415177),
+    url('/art/ocean.webp') center/cover;
+}
+.app.tone-2 .raised .worldpane {
+  background:
+    radial-gradient(ellipse at center, #1a627794, #001327ee),
+    url('/art/ocean.webp') center/cover;
+}
+.raised .worldpane:before {
+  position: absolute;
+  content: '';
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(90deg, #cefff90e 1px, transparent 1px),
+    linear-gradient(0deg, #cefff90e 1px, transparent 1px);
+  background-size: 84px 84px;
+  mask-image: radial-gradient(ellipse at 50% 51%, #0001, #000c);
+}
+.reliefStage {
+  isolation: isolate;
+  transition: opacity 0.24s;
+}
+.reliefStage canvas.water {
+  pointer-events: none;
+  z-index: -1;
+}
+.reliefStage canvas.raisedInk {
+  pointer-events: none;
+}
+.reliefStage .rider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  z-index: 2;
+}
+.reliefStage .rider i {
+  position: absolute;
+  display: block;
+  top: -7px;
+  left: -12px;
+  width: 24px;
+  height: 14px;
+  border: 2px solid #fff9dc;
+  background: #da5528;
+  border-radius: 6px 8px 8px 6px;
+  box-shadow: 0 1px 6px #04272c99;
+}
+.reliefStage .rider i:after {
+  content: '';
+  position: absolute;
+  top: 1px;
+  right: 4px;
+  bottom: 1px;
+  width: 6px;
+  background: #143c47;
+  border-radius: 2px;
+}
+.atlasSwitch,
+.routeLegend,
+.reliefNote,
+.miniatureAction,
+.reliefStage .mapkeys,
+.plan41 .floatRoute {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  position: absolute;
+  z-index: 3;
+  border: 1px solid #b5e4dc44;
+  border-radius: 32px;
+  box-shadow: 0 5px 19px #03273240;
+  color: #f5f8ef;
+  background: #062f3aee;
+  backdrop-filter: blur(14px);
+}
+.atlasSwitch {
+  top: 19px;
+  left: 21px;
+  padding: 4px;
+  max-width: calc(100% - 40px);
+}
+.atlasSwitch button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 26px;
+  min-height: 44px;
+  padding: 7px 14px;
+  font-size: 13.5px;
+  font-weight: 660;
+  line-height: 1.12;
+}
+.atlasSwitch button[aria-pressed='true'],
+.reliefStage .mapkeys button[aria-pressed='true'] {
+  background: #ffda86;
+  color: #10353e;
+  box-shadow: 0 2px 4px #04172650;
+}
+.atlasSwitch button[aria-pressed='false']:hover {
+  background: #ffffff18;
+}
+.reliefStage .mapkeys {
+  flex-direction: column;
+  gap: 0;
+  right: 19px;
+  padding: 3px;
+  top: 50%;
+}
+.reliefStage .mapkeys button {
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  border: 0;
+}
+.reliefStage .mapkeys button:hover {
+  color: #ffd77d;
+  background: #ffffff12;
+}
+.reliefStage .mapkeys .northPointer {
+  color: #ffdf97;
+  width: 22px;
+  height: 22px;
+}
+.raisedPin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  left: 0;
+  top: 0;
+  visibility: hidden;
+  box-shadow: 0 3px 9px #00313e52;
+  border: 1px solid #b4e6dd99;
+  border-radius: 24px;
+  min-height: 32px;
+  padding: 7px 12px;
+  gap: 6px;
+  background: #07333ef5;
+  color: #fff8e8;
+  max-width: min(218px, 49%);
+  font-size: 13px;
+  font-weight: 680;
+  line-height: 1.15;
+  letter-spacing: 0.002em;
+  z-index: 1;
+}
+.raisedPin:before {
+  content: '';
+  position: absolute;
+  inset: -5px 0;
+}
+.raisedPin span {
+  display: block;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  min-width: 0;
+}
+.raisedPin i {
+  background: #fff0c8;
+  color: #0c3b3b;
+  flex: none;
+  font-style: normal;
+  border-radius: 50%;
+  height: 23px;
+  min-width: 23px;
+  display: grid;
+  place-items: center;
+}
+.raisedPin.via,
+.raisedPin.chosen:has(i) {
+  padding: 4px 12px 4px 5px;
+}
+.raisedPin.idea,
+.raisedPin.city {
+  background: #fff9e9;
+  color: #0f3e40;
+  border-color: #f8fff1;
+}
+.raisedPin.chosen {
+  z-index: 2;
+  border-color: #fff0b9;
+  background: #ffce66;
+  color: #082e38;
+  box-shadow:
+    0 0 0 4px #fff3ad26,
+    0 6px 20px #04383fa3;
+  font-size: 14px;
+}
+.raisedPin.chosen i {
+  background: #0b3f41;
+  color: #ffdd8d;
+}
+.raisedPin:hover {
+  background: #ffedbd;
+  color: #183c41;
+}
+.raisedPin:focus-visible {
+  outline: 3px solid white;
+}
+.raisedPin svg {
+  flex-shrink: 0;
+}
+.reliefNote {
+  bottom: 20px;
+  left: 20px;
+  font-size: 12px;
+  padding: 9px 14px;
+  font-weight: 570;
+  gap: 7px;
+}
+.reliefNote svg {
+  color: #ffdb8f;
+}
+.credits41 {
+  position: absolute;
+  right: 14px;
+  bottom: 10px;
+  color: #e3f9f4 !important;
+  font-size: 11px !important;
+  text-shadow: 0 1px 3px #003744;
+  background: #0133409c;
+  border-radius: 6px;
+  padding: 3px 6px;
+}
+.routeLegend {
+  right: 18px;
+  bottom: 44px;
+  padding: 10px 15px;
+  font-size: 12px;
+  font-weight: 600;
+  gap: 13px;
+  pointer-events: none;
+}
+.routeLegend span {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.routeLegend i {
+  display: block;
+  width: 22px;
+  height: 4px;
+  border-radius: 4px;
+  background: #ffc054;
+  box-shadow: 0 0 0 1px #fff7cf;
+}
+.routeLegend i.oldLine {
+  height: 0;
+  box-shadow: none;
+  border-top: 2.5px dashed #f3ffff;
+}
+.miniatureAction {
+  bottom: 48px;
+  left: 21px;
+  padding: 7px 15px 7px 7px;
+  gap: 12px;
+  border-radius: 18px;
+  max-width: 38%;
+}
+.miniatureAction span:last-child {
+  display: grid;
+  text-align: left;
+  font-size: 15px;
+  gap: 3px;
+}
+.miniatureAction .thumb {
+  width: 66px;
+  height: 58px;
+  overflow: hidden;
+  border-radius: 13px;
+  position: relative;
+  flex-shrink: 0;
+}
+.miniatureAction small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--gold);
+  font-weight: 660;
+}
+.desk.plan41 .floatRoute,
+.desk.playingRoute .floatRoute {
+  left: auto;
+  right: 20px;
+  top: 21px;
+  transform: none;
+  max-width: 45%;
+  font-size: 14px;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 15px;
+}
+.desk.raised .routeCard {
+  bottom: 28px;
+  left: 20px;
+  max-width: 43%;
+  width: 412px;
+  z-index: 3;
+  background: #052f39f5;
+}
+.raised:has(.routeCard) .reliefNote {
+  display: none;
+}
+.playingRoute.raised .insetMap {
+  bottom: 38px;
+}
+@container (max-width:690px) {
+  .reliefNote {
+    display: none;
+  }
+  .reliefStage .mapkeys {
+    right: 9px;
+  }
+  .raisedPin {
+    font-size: 12px;
+  }
+  .routeLegend {
+    display: none;
+  }
+}
+@container (max-height:352px) {
+  .reliefStage .mapkeys button:nth-child(1),
+  .reliefStage .mapkeys button:nth-child(4) {
+    display: none;
+  }
+  .reliefStage .mapkeys {
+    top: 55%;
+  }
+}
+@container (max-height:190px) {
+  .reliefStage .mapkeys,
+  .reliefStage .credits41,
+  .reliefStage .raisedPin,
+  .atlasSwitch,
+  .floatRoute {
+    display: none;
+  }
+}
+@media (max-width: 1230px) {
+  .raised:has(.routeCard) .reliefNote {
+    display: flex;
+  }
+  .desk.plan41 .floatRoute,
+  .desk.playingRoute .floatRoute {
+    max-width: 45%;
+    font-size: 12px;
+  }
+}
+@media (max-width: 1020px) {
+  .reliefNote,
+  .raised:has(.routeCard) .reliefNote,
+  .routeLegend,
+  .plan41 .floatRoute {
+    display: none;
+  }
+  .atlasSwitch {
+    top: 11px;
+    left: 11px;
+    max-width: calc(100% - 22px);
+    gap: 0;
+  }
+  .atlasSwitch button {
+    min-height: 42px;
+    font-size: 12px;
+    padding-inline: 10px;
+  }
+  .app.work .deskTop {
+    min-height: 44px;
+  }
+  .miniatureAction {
+    max-width: 48%;
+    left: 10px;
+    bottom: 32px;
+  }
+}
+@media (max-width: 790px) {
+  .atlasSwitch {
+    padding: 3px;
+    top: 9px;
+    left: 9px;
+    max-width: calc(100% - 18px);
+  }
+  .atlasSwitch button {
+    min-height: 40px;
+    padding: 6px 11px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  .reliefStage .mapkeys {
+    padding: 0;
+    right: 7px;
+  }
+  .reliefStage .mapkeys button {
+    width: 41px;
+    height: 43px;
+    min-height: 43px;
+  }
+  .reliefStage .raisedPin {
+    min-height: 28px;
+    font-size: 11.5px;
+    padding: 6px 9px;
+  }
+  .reliefStage .raisedPin:has(i) {
+    padding: 3px 7px 3px 4px;
+  }
+  .raisedPin i {
+    height: 20px;
+    min-width: 20px;
+    font-size: 11px;
+  }
+  .raisedPin.chosen {
+    max-width: 57%;
+  }
+  .credits41 {
+    bottom: 25px;
+    right: 9px;
+    font-size: 10px !important;
+  }
+  .placeTitle .thumb {
+    width: 55px;
+    height: 50px;
+    border-radius: 12px;
+  }
+  .desk .placeTitle h2 {
+    font-size: 27px;
+  }
+  .discovery .visitedTime {
+    margin: 8px 0;
+    padding: 7px 12px;
+  }
+  .discovery .visitedTime b {
+    font-size: 17px;
+  }
+  .discovery .visitedTime strong {
+    font-size: 12px;
+  }
+  .desk .discovery .routeStrip {
+    margin: 0;
+    padding: 2px 0 8px;
+  }
+  .discovery .sectionline {
+    min-height: 34px;
+    margin-block: 1px;
+  }
+  .discovery .navIdeas button {
+    font-size: 12px;
+  }
+  .miniatureAction {
+    bottom: 40px;
+    left: 10px;
+    padding: 5px;
+    border-radius: 12px;
+  }
+  .miniatureAction span:last-child {
+    font-size: 0;
+    gap: 0;
+  }
+  .miniatureAction .thumb {
+    width: 37px;
+    height: 33px;
+    border-radius: 8px;
+  }
+  .miniatureAction small {
+    font-size: 11px;
+  }
+  .desk.playingRoute .floatRoute {
+    top: auto;
+    bottom: 34px;
+    left: 9px;
+    right: auto;
+    max-width: 57%;
+    min-height: 35px;
+    font-size: 11px;
+  }
+  .desk .pinPair button {
+    font-size: 12px;
+  }
+  .sheet2 .atlasSwitch,
+  .sheet2 .miniatureAction {
+    display: none;
+  }
+}
+@media (max-width: 540px) {
+  .discovering .atlasSwitch button {
+    font-size: 11.5px;
+    min-width: 0;
+    padding-inline: 9px;
+  }
+  :lang(ta) .discovering .atlasSwitch button,
+  :lang(si) .discovering .atlasSwitch button {
+    font-size: 10.5px;
+    padding-inline: 7px;
+  }
+  .discovering .atlasSwitch button svg {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  .atlasSwitch button {
+    font-size: 11px;
+    padding-inline: 7px;
+  }
+  .desk .placeTitle h2 {
+    font-size: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reliefStage {
+    transition: none;
+  }
+}
+
+.desk .sampleRoute.coastSample {
+  font-weight: 600;
+  padding: 8px;
+  color: inherit;
+  gap: 12px;
+  border: var(--line2);
+  border-radius: 14px;
+}
+.desk .discovery .storyCopy {
+  margin: 15px 0 6px;
+  line-height: 1.55;
+}
+.desk .discovery .stopLeg {
+  padding: 14px 16px;
+  margin: 12px 0 15px;
+  border-radius: 16px;
+  background: #001e292f;
+  border: 1px solid #a0e2d320;
+}
+.desk .discovery .stopLeg p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.desk .discovery .stopLeg b {
+  font-weight: 600;
+  color: var(--gold);
+}
+.desk .discovery .stopLeg p + p {
+  padding-top: 9px;
+  border-top: var(--line2);
+  margin-top: 9px;
+}
+.desk .dirTools svg {
+  flex-shrink: 0;
+}
+
+@media (max-width: 790px) and (orientation: portrait) {
+  .app.work .desk .deskTop {
+    min-height: 62px;
+    padding-top: 18px;
+  }
+  .app.work .desk .deskTop button.handle {
+    top: 0;
+    min-height: 0;
+    height: 17px;
+  }
+}

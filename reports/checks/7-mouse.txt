@@ -1,0 +1,12 @@
+Island left orbit, right pan, Shift label pan, reset and wheel OK
+Colombo local model rotates and pans independently of Plan OK
+Destinations right and Shift translate, left rotates by default OK
+City miniature and collection position OK
+Highlights + new guides + place and back OK
+Route pan / right-drag / middle-drag / outside release OK
+Pan, scroll, double click and reset .worldpane .geo:not(.mini) canvas
+Pan, scroll, double click and reset dialog .geo:not(.mini) canvas
+Planner filters OK
+Touch orbit and pinch OK
+Highlights + new guides + place and back OK
+errors [] external []

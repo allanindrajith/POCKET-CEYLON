@@ -1,0 +1,5 @@
+Endpoint edit, stale stops, road and 3D route, restore, keep four, Undo and direct passed.
+Six photo guide, six map links, personal photo replacement, removal and local-only memory passed.
+Nature filters, elephant, water, zoom, photo, details, Back, unchanged trip and Wonders at 1500 900
+Nature filters, elephant, water, zoom, photo, details, Back, unchanged trip and Wonders at 390 844
+No uncaught errors or external requests.

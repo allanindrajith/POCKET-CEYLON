@@ -1,0 +1,557 @@
+.nstage,
+.ns-empty {
+  position: absolute;
+  inset: 0;
+  z-index: 7;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  overflow: hidden;
+  container-type: size;
+  color: #fffbef;
+  background: #062e31;
+  font:
+    600 14px DM,
+    LocalSI,
+    LocalTA,
+    sans-serif;
+}
+.ns-empty {
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+}
+.ns-empty button {
+  color: #ffda7d;
+}
+.desk:has(.nstage.is-wide) .worldpane {
+  inset: 0;
+  z-index: 28;
+}
+.desk:has(.nstage.is-wide) .sidebar {
+  visibility: hidden;
+}
+.ns-main {
+  position: relative;
+  min-height: 0;
+  flex: 1;
+  overflow: hidden;
+}
+.ns-screen,
+.ns-render,
+.ns-zoomphoto,
+.ns-illustration,
+.ns-illustration > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+}
+.ns-screen {
+  background: linear-gradient(#267674, #065661);
+  cursor: grab;
+}
+.ns-screen:active {
+  cursor: grabbing;
+}
+.ns-screen canvas,
+.ns-zoomphoto img,
+.ns-illustration > img {
+  display: block;
+  height: 100%;
+  width: 100%;
+  touch-action: none;
+  object-fit: cover;
+}
+.ns-screen canvas:focus-visible {
+  outline-offset: -4px;
+}
+.ns-screen:after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: linear-gradient(180deg, #001e24bc, transparent 27%, transparent 62%, #001d20c4 91%, #032529f2);
+  pointer-events: none;
+}
+.nstage button,
+.nstage select {
+  font:
+    700 13px DM,
+    LocalSI,
+    LocalTA,
+    sans-serif;
+  gap: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fffdf3;
+  border: 1px solid #edfdf548;
+  border-radius: 22px;
+  background: #062e36d9;
+  min-width: 39px;
+  min-height: 39px;
+  padding: 0 14px;
+  cursor: pointer;
+  flex: none;
+  white-space: nowrap;
+}
+.nstage button[aria-label] {
+  padding: 0;
+}
+.nstage button:hover,
+.nstage select:hover {
+  background: #07595c;
+  border-color: #ffe098;
+}
+.nstage button:focus-visible,
+.nstage select:focus-visible {
+  outline: 2px solid #ffdb74;
+  outline-offset: -3px;
+}
+.nstage button[aria-pressed='true'],
+.nstage button.ns-primary {
+  background: #ffda87;
+  color: #0a3335;
+  border-color: #ffdf94;
+}
+.nstage button.ns-primary:hover {
+  background: #ffe7b4;
+}
+.ns-tools {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  position: absolute;
+  right: 20px;
+  top: 48%;
+  transform: translateY(-50%);
+  border: 1px solid #ffffff45;
+  border-radius: 26px;
+  padding: 4px;
+  background: #052d35e0;
+  box-shadow: 0 4px 20px #09263135;
+}
+.ns-tools button {
+  border: none;
+  background: transparent;
+}
+.ns-caption {
+  position: absolute;
+  top: 23px;
+  left: 28px;
+  text-shadow: 0 1px 8px #001a1fcc;
+  pointer-events: none;
+  max-width: calc(100% - 225px);
+}
+.ns-caption small {
+  font-weight: 800;
+  color: #ffeca7;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+.ns-caption h2 {
+  margin: 5px 0 0;
+  font:
+    550 clamp(26px, 3.6cqw, 43px) / 1.08 Book,
+    LocalSI,
+    LocalTA,
+    serif;
+  letter-spacing: -0.045em;
+  color: #fffbee;
+  text-wrap: balance;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.ns-head {
+  position: absolute;
+  top: 21px;
+  right: 21px;
+  display: flex;
+  gap: 8px;
+}
+.ns-base {
+  position: absolute;
+  inset: auto 24px 12px;
+  pointer-events: none;
+}
+.ns-base button,
+.ns-base select,
+.ns-base a {
+  pointer-events: auto;
+}
+.ns-angles {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.ns-angles select {
+  padding: 0 7px;
+  background: #123d3f;
+}
+.ns-actions,
+.ns-hint,
+.ns-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ns-actions {
+  justify-content: space-between;
+  margin-top: 8px;
+}
+.ns-hint {
+  font-size: 12px;
+  color: #edf9f1;
+  text-shadow: 0 1px 4px #001b1e;
+}
+.ns-hint a {
+  color: inherit;
+  text-decoration: underline;
+}
+.ns-carousel {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  padding: 16px;
+  background: linear-gradient(#032529, #042e34);
+  border-top: 1px solid #ffffff24;
+}
+.ns-rail {
+  flex: 1;
+  position: relative;
+  min-width: 0;
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-color: #73a59d #053b40;
+  scrollbar-width: thin;
+  padding-bottom: 6px;
+  scroll-snap-type: x proximity;
+}
+.ns-rail button {
+  flex: 1 0 139px;
+  max-width: 230px;
+  min-height: 0;
+  height: clamp(76px, 13cqh, 112px);
+  padding: 0;
+  display: flex;
+  align-items: end;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 1px solid #a5d7ca75;
+  scroll-snap-align: center;
+}
+.ns-rail button img,
+.ns-rail button .thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: -2;
+}
+.ns-rail button:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 25%, #001c1fef 100%);
+  z-index: -1;
+}
+.ns-rail button span:last-child {
+  width: 100%;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  padding: 12px 4px 9px;
+  color: #fff;
+  text-align: center;
+}
+.ns-rail button[aria-pressed='true'] {
+  border: 2px solid #ffdb84;
+}
+.ns-rail button[aria-pressed='true'] span:last-child {
+  color: #ffe098;
+}
+.ns-rail::-webkit-scrollbar {
+  height: 4px;
+}
+.ns-rail::-webkit-scrollbar-thumb {
+  background: #78b0a7;
+  border-radius: 10px;
+}
+@container (max-width:740px) or (max-height:600px) {
+  .ns-caption {
+    top: 15px;
+    left: 16px;
+    max-width: calc(100% - 161px);
+  }
+  .ns-caption small {
+    letter-spacing: 1px;
+    font-size: 10px;
+  }
+  .ns-caption h2 {
+    font-size: clamp(20px, 4.6cqw, 28px);
+  }
+  .ns-head {
+    top: 12px;
+    right: 12px;
+    gap: 4px;
+  }
+  .ns-tools {
+    right: 9px;
+    padding: 2px;
+    gap: 0;
+  }
+  .nstage button,
+  .nstage select {
+    min-height: 34px;
+    min-width: 34px;
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .ns-base {
+    inset: auto 13px 10px;
+  }
+  .ns-actions {
+    margin-top: 6px;
+  }
+  .ns-hint {
+    font-size: 11px;
+    max-width: 30%;
+  }
+  .ns-hint svg {
+    display: none;
+  }
+  .ns-carousel {
+    padding: 9px;
+    gap: 7px;
+  }
+  .ns-rail {
+    gap: 7px;
+  }
+  .ns-rail button {
+    height: 73px;
+    flex-basis: 113px;
+    padding: 0;
+  }
+  .ns-rail button span:last-child {
+    padding: 6px 3px;
+  }
+  .ns-angles {
+    gap: 4px;
+  }
+}
+@container (max-width:540px) {
+  .ns-actions {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .ns-hint {
+    display: none;
+  }
+  .ns-hint:has(a) {
+    display: block;
+    max-width: 100%;
+  }
+  .ns-carousel > button {
+    display: none;
+  }
+  .ns-rail button {
+    flex-basis: 105px;
+  }
+  .ns-head button:first-child {
+    font-size: 0;
+    gap: 0;
+    padding: 0;
+  }
+  .ns-caption {
+    max-width: calc(100% - 103px);
+  }
+  .ns-angles {
+    overflow: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+    pointer-events: auto;
+  }
+  .ns-links {
+    gap: 4px;
+    min-width: 0;
+  }
+  .ns-links button {
+    font-size: 11px;
+    max-width: 82cqw;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.1;
+  }
+}
+@container (max-height:470px) {
+  .ns-base {
+    bottom: 6px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 5px;
+  }
+  .ns-hint,
+  .ns-hint:has(a) {
+    display: none;
+  }
+  .ns-angles {
+    min-width: 0;
+    pointer-events: auto;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    scrollbar-width: thin;
+  }
+  .ns-angles select,
+  .ns-angles button {
+    font-size: 11px;
+    padding: 0 8px;
+    min-height: 31px;
+  }
+  .ns-tools {
+    top: 50%;
+    right: 6px;
+  }
+  .ns-tools button {
+    min-height: 31px;
+    min-width: 31px;
+  }
+  .ns-caption {
+    top: 10px;
+    left: 12px;
+  }
+  .ns-caption h2 {
+    margin-top: 2px;
+    font-size: 20px;
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .ns-head {
+    top: 9px;
+    right: 8px;
+  }
+  .ns-rail button {
+    height: 57px;
+    flex-basis: 97px;
+    font-size: 11px;
+  }
+  .ns-carousel {
+    padding: 7px 9px;
+  }
+  .ns-rail {
+    padding-bottom: 3px;
+  }
+  .ns-actions {
+    margin: 0;
+    flex: none;
+  }
+  .ns-links button {
+    font-size: 0;
+    gap: 0;
+    min-width: 34px;
+    padding: 0;
+  }
+  .ns-links button svg + svg {
+    display: none;
+  }
+  .ns-screen:after {
+    background: linear-gradient(180deg, #001e24b8, transparent 33%, transparent 75%, #021e20a6);
+  }
+}
+@container (max-height:290px) {
+  .ns-carousel,
+  .ns-angles,
+  .ns-caption small,
+  .ns-tools button:last-child {
+    display: none;
+  }
+  .ns-caption {
+    max-width: calc(100% - 170px);
+  }
+  .ns-caption h2 {
+    font-size: 17px;
+  }
+}
+@container (max-height:170px) {
+  .ns-base,
+  .ns-tools {
+    display: none;
+  }
+}
+@media (max-width: 800px) {
+  .desk .nstage:not(.is-wide) {
+    bottom: 18px;
+  }
+}
+
+.app .nstage .ns-angles select {
+  width: auto;
+  max-width: 135px;
+  padding: 0 9px;
+  border-radius: 20px;
+  font:
+    700 13px DM,
+    LocalSI,
+    LocalTA,
+    sans-serif;
+}
+.ns-angles,
+.ns-head,
+.ns-tools,
+.ns-links {
+  pointer-events: auto;
+}
+@container (max-width:540px) {
+  .app .nstage .ns-angles select {
+    padding: 0 2px;
+    font-size: 11px;
+    flex: none;
+    max-width: 138px;
+  }
+  .ns-angles {
+    gap: 3px;
+  }
+  .ns-angles button {
+    padding: 0 7px;
+  }
+}
+@container (max-height:470px) {
+  .app .nstage .ns-angles select {
+    height: 31px;
+    min-height: 31px;
+  }
+  .ns-caption h2 {
+    font-size: 19px;
+  }
+}
+
+.nstage:has(~ .atlasSwitch) {
+  top: 83px;
+}
+.desk .worldpane:has(.nstage.is-wide) .nstage {
+  top: 0;
+}
+.desk .worldpane:has(.nstage.is-wide) .atlasSwitch {
+  visibility: hidden;
+}
+@media (max-width: 780px) {
+  .nstage:has(~ .atlasSwitch) {
+    top: 53px;
+  }
+}

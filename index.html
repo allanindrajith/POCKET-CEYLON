@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#064351" />
+    <meta
+      name="description"
+      content="A miniature Sri Lanka you can turn in your hands. Explore all 25 districts, find a local walk and preview a road trip offline."
+    />
+    <title>Pocket Ceylon 7.2.0 — Sri Lanka travel atlas</title>
+    <link rel="icon" href="/symbol.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/fonts/dm-sans-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="/art/ocean.webp" as="image" />
+  </head>
+  <body>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #043542;
+      }
+      #arrival {
+        position: fixed;
+        inset: 0;
+        z-index: 10000;
+        overflow: hidden;
+        display: grid;
+        place-items: center;
+        background: radial-gradient(ellipse at 50% 38%, #0e6d70, #073e47 47%, #032734);
+        color: #fff9ec;
+        pointer-events: none;
+        transition: opacity 0.48s ease;
+        animation: escape 0s 12s forwards;
+      }
+      #arrival.arrived {
+        opacity: 0;
+      }
+      #arrival section {
+        position: relative;
+        text-align: center;
+        padding: 32px 0;
+      }
+      #arrival strong {
+        font:
+          normal clamp(37px, 6vw, 65px) Georgia,
+          serif;
+        letter-spacing: -0.055em;
+        display: block;
+      }
+      #arrival small {
+        font:
+          600 10px Arial,
+          sans-serif;
+        letter-spacing: 0.29em;
+        color: #ffe1a1;
+        margin: 15px auto 23px;
+        display: block;
+      }
+      #arrival svg {
+        width: 88px;
+        display: block;
+        margin: 0 auto 10px;
+        animation: sunrise 0.7s ease-out both;
+      }
+      #arrival section:before,
+      #arrival section:after {
+        content: '';
+        border: 1px solid #ffeec719;
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: min(92vw, 560px);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+      }
+      #arrival section:after {
+        border-style: dashed;
+        width: min(116vw, 740px);
+        border-color: #ffe29132;
+      }
+      #arrival i {
+        display: block;
+        width: 104px;
+        height: 2px;
+        background: #a7d8c74f;
+        overflow: hidden;
+        margin: auto;
+      }
+      #arrival i:after {
+        content: '';
+        display: block;
+        height: 100%;
+        width: 60%;
+        background: #ffcd67;
+        animation: crossing 1.15s infinite ease-in-out;
+      }
+      @keyframes sunrise {
+        from {
+          opacity: 0.35;
+          transform: translateY(10px);
+        }
+      }
+      @keyframes crossing {
+        from {
+          transform: translateX(-100%);
+        }
+        to {
+          transform: translateX(180%);
+        }
+      }
+      @keyframes escape {
+        to {
+          visibility: hidden;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #arrival svg,
+        #arrival i:after {
+          animation: none;
+        }
+        #arrival {
+          transition: none;
+        }
+      }
+    </style>
+    <div role="status" id="arrival">
+      <section>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <circle cx="32" cy="28" r="18" fill="#ffcc62" />
+          <path
+            fill="#00454c"
+            d="M10 43q11-5 26-3q-3-11-8-17l-8 9q-2-6 5-11l-13 1q4-6 13-4q-2-4-8-6q8 0 11 6q2-9 12-9q-6 2-8 9q9-5 15 3l-14 1q7 5 6 9l-8-7q5 6 9 16l14 3v7H10Z"
+          />
+          <path
+            d="M9 47q12-3 23 0t23 0M17 53q7-2 15 0t15 0"
+            stroke="#ffcf75"
+            fill="none"
+            stroke-linecap="round"
+            stroke-width="2.4"
+          /></svg
+        ><strong>Pocket Ceylon</strong><small>SRI LANKA &nbsp; / &nbsp; TRAVEL ATLAS</small><i></i>
+      </section>
+    </div>
+    <div id="root"></div>
+    <noscript
+      ><style>
+        #arrival {
+          display: none;
+        }</style
+      >Please enable JavaScript to explore Pocket Ceylon.</noscript
+    >
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

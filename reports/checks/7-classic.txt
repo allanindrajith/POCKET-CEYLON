@@ -1,0 +1,6 @@
+Browser 143.0.7499.0
+Classic, search, Back, bookmark, Galle Face, walk and shortening OK
+Manual pin cancellation, manual endpoints, via, suggestion, timeline, saved data and reload OK
+Offline phone, day trip, preview, sheet positions and walk OK
+Blocked storage, failed map and failed image OK
+External requests [] Uncaught errors []

@@ -1,0 +1,3 @@
+Bentota uses WebGL 2.
+Bentota label drag, outside release, interrupted drag, reset, rotate, pan and 36 nearby places passed.
+No external requests or uncaught browser exceptions.

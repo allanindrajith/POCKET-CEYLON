@@ -1,0 +1,10 @@
+Desktop- 01-Planner
+Options ['Parrot Rock', 'Mirissa Beach', 'Bogahagoda', 'Galle Fort Lighthouse', 'Hikkaduwa Beach', 'Bentota Beach', 'Galle Face Green']
+Desktop- 02-Route
+Desktop- 03-Galle-Face-Green
+Desktop- 04-Road-map
+Desktop- 05-Place
+Desktop- 06-Added
+Inserted ['w1158896222', 'green', 'w503005407'] trincomalee
+Arrived, device API untouched
+Errors [] external []

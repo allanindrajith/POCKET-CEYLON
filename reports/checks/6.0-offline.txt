@@ -1,0 +1,6 @@
+Imported Matara to Jaffna, verified totals, seven PDF map links and repeated Bentota model controls
+Nine narrated stops, pause, mute, replay, exit and zoom passed
+Destinations and district picks passed
+Selecting an off-route sight, adding, exporting and reset with Back, reload and saved copy passed
+Mobile draft, redaction, long notes and Unicode passed
+No external requests or uncaught errors

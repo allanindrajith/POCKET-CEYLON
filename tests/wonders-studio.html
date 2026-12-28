@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Model review · Ceylon Wonders</title>
+<canvas></canvas>
+<script type="module">
+  import { create, renderer, aim, camera, defaultSky } from '/src/wonders/create.js'
+  import { scenes, viewNames, tourStops } from '/src/wonders/catalog.js'
+  import { sights } from '/src/atlas/catalog.js'
+  import { naturalModels } from '/src/atlas/nature.js'
+  window.cascades=sights.filter(p=>p.kind==='Waterfall').map(p=>naturalModels(p)[0]).filter(id=>id.startsWith('cascade-'))
+  const canvas = document.querySelector('canvas'),
+    gl = renderer(canvas),
+    cam = camera()
+  let s
+  window.slugs = scenes.map((o) => o.id)
+  window.paint = (id, w, h, yaw, time = 1.36, index = 0, eco = false, sky = defaultSky(id)) => {
+    const p = window.cascades.includes(id)?scenes.find(x=>x.id==='dunhinda'):scenes.find((x) => x.id === id)
+    if (!p) throw Error('Unknown scene ' + id)
+    if (s?.id !== id || s.eco !== eco) {
+      s?.free()
+      s = create(id, eco)
+      if (s.frames.length !== viewNames(p).length || s.marks.length < p.points.length)
+        throw Error('Missing camera or point in ' + id)
+      for (const frame of [...s.frames, ...s.marks])
+        if (!frame.every(Number.isFinite)) throw Error('Invalid camera or point in ' + id)
+      if (tourStops[id])
+        for (let step = 0; step <= 25; step++)
+          if (!s.guide(step / 25).every(Number.isFinite)) throw Error('Broken path in ' + id)
+      for (const t of [0, 1.5, 3.1, 7.5, 14, 19.5, 23.9]) {
+        s.update(t, { sky })
+        s.scene.updateMatrixWorld(true)
+        s.scene.traverse((o) => {
+          if (!o.matrixWorld.elements.every(Number.isFinite)) throw Error('Motion matrix in ' + id)
+        })
+      }
+    }
+    gl.setSize(w, h)
+    const frame = [...s.frames[index]]
+    frame[4] += yaw
+    aim(cam, frame, w / h, s)
+    s.update(time, { sky })
+    gl.shadowMap.enabled = !eco
+    gl.render(s.scene, cam)
+    if (!gl.info.render.triangles || gl.getContext().getError() !== 0) throw Error('WebGL error in ' + id)
+    return {
+      pixels: canvas.toDataURL('image/webp', 0.91).split(',')[1],
+      tri: gl.info.render.triangles,
+      calls: gl.info.render.calls,
+      presets: s.frames.length,
+      points: s.marks.length,
+    }
+  }
+</script>

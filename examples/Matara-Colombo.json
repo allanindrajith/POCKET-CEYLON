@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "trip": {
+    "anytime": false,
+    "coastal": false,
+    "priorAvoid": false,
+    "retainPin": false,
+    "uid": "coast71",
+    "name": "Southern forts and the west coast",
+    "from": "matara",
+    "to": "colombo",
+    "stops": [
+      {
+        "id": "star",
+        "uid": "my60ctb0wx6gy",
+        "day": 1,
+        "dwell": 35,
+        "access": 8,
+        "note": "",
+        "locked": false,
+        "via": false
+      },
+      {
+        "id": "w229404800",
+        "uid": "my60ctb0al3r0",
+        "day": 1,
+        "dwell": 35,
+        "access": 10,
+        "note": "",
+        "locked": false,
+        "via": false
+      },
+      {
+        "id": "light",
+        "uid": "my60ctb0x0u47",
+        "day": 1,
+        "dwell": 15,
+        "access": 10,
+        "note": "",
+        "locked": false,
+        "via": false
+      },
+      {
+        "id": "w1158896222",
+        "uid": "my60ctb02nl59",
+        "day": 1,
+        "dwell": 25,
+        "access": 10,
+        "note": "",
+        "locked": false,
+        "via": false
+      }
+    ],
+    "date": "2026-12-27",
+    "time": "08:00",
+    "by": "",
+    "days": 1,
+    "budget": 45,
+    "interest": "All",
+    "walk": false,
+    "avoid": false,
+    "note": "",
+    "walkLimit": 60
+  }
+}
